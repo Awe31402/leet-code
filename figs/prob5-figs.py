@@ -150,7 +150,7 @@ def fig_bestl():
             p.append(text(x0 + 8 * STEP, y + 68, "→" + msg.split("→")[1], 14))
     y = 70 + 2 * 140
     p.append(f'<rect x="20" y="{y - 10}" width="780" height="40" rx="8" fill="#fffbeb" stroke="#d97706"/>')
-    p.append(text(36, y + 16, "兩種情況都是 bestL = i − (len−1)/2，所以 prob5.cpp:28 一行就夠，不用分開寫", 15, weight="bold"))
+    p.append(text(36, y + 16, "兩種情況都是 bestL = i − (len−1)/2，所以 prob5.h:28 一行就夠，不用分開寫", 15, weight="bold"))
     save("prob5-bestl", p)
 
 

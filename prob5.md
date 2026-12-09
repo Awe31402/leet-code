@@ -4,7 +4,7 @@
 
 - 題目：https://leetcode.com/problems/longest-palindromic-substring/
 - 限制：`1 <= s.length <= 1000`，`s` 只包含數字和英文字母
-- 程式：[prob5.cpp](prob5.cpp)（g++ 12，`-std=c++17`）
+- 程式：[prob5.h](prob5.h)（解答）、[prob5_test.cpp](prob5_test.cpp)（Google Test 單元測試），g++ 12，`-std=c++17`
 
 ## 1. 基本概念
 
@@ -39,8 +39,10 @@
 
 ### 2.1 檔案地圖
 
-    prob5.cpp                ---- 解答（Solution::longestPalindrome）＋ main 跑題目範例
-    logs/prob5-verify.log    ---- 現行版本的驗證輸出（固定測資、隨機對拍、耗時）
+    prob5.h                  ---- 解答（Solution::longestPalindrome），就是貼到 LeetCode 的內容
+    prob5_test.cpp           ---- Google Test 單元測試（題目範例、邊界、隨機對拍、n = 1000）
+    CMakeLists.txt           ---- 用 /usr/src/googletest 建 gtest；add_problem(probN) 加一題
+    logs/prob5-verify.log    ---- 現行版本的 gtest 輸出
     logs/prob5-v1-bugs.log   ---- 第一版（有 bug）的輸出，對照 §4.3
     figs/prob5-*.svg / .png  ---- 筆記用圖；figs/prob5-figs.py 產生 svg 並轉 png
 
@@ -59,7 +61,7 @@
 
 ## 4. 詳細分析
 
-### 4.1 expand（[prob5.cpp:14](prob5.cpp#L14)）
+### 4.1 expand（[prob5.h:14](prob5.h#L14)）
 
 ```cpp
         // 擴張中心法
@@ -83,7 +85,7 @@
 
 `expand` 用 lambda、`[&]` 捕捉 `s` 和 `n`，是為了不用把字串當參數傳來傳去；`s` 本身也不會被修改。
 
-### 4.2 longestPalindrome 主迴圈（[prob5.cpp:22](prob5.cpp#L22)）
+### 4.2 longestPalindrome 主迴圈（[prob5.h:22](prob5.h#L22)）
 
 ```cpp
         int n = s.size();
@@ -126,13 +128,24 @@
 
 ## 5. 驗證
 
-驗證環境：g++ 12 `-O2`，aarch64。完整輸出在 [logs/prob5-verify.log](logs/prob5-verify.log)。
+用 Google Test（系統的 googletest 1.12.1 原始碼，由 CMake 一起建）寫單元測試，測試在 [prob5_test.cpp](prob5_test.cpp)：
 
-| 實驗 | 怎麼做 | 看到什麼 |
+```bash
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release   # 第一次才需要
+cmake --build build -j4
+ctest --test-dir build --output-on-failure       # 或直接 ./build/prob5_test
+```
+
+| 測試 | 檢查什麼 | 結果 |
 |---|---|---|
-| 固定測資 | 題目範例加上邊界：`a`、`ab`、`aba`、`abba`、`racecar`、`aaaa`、`abacdfgdcaba` | 全部正確（`babad` → `bab`，題目也接受 `aba`） |
-| 隨機對拍 | 50000 組長度 0～14、字母只有 `{a,b,c}` 的字串（字母少才容易出現回文），跟 O(n³) 暴力解比較答案長度，並檢查回傳值是回文、是 `s` 的子字串 | 失敗 0 組 |
-| 最壞耗時 | n = 1000（題目上限）| 全部 `a`：692 µs（每個中心都擴到底，正是 O(n²) 的最壞情況）；隨機 a～z：6 µs（幾乎每次擴一兩步就停） |
+| `Example1_Babad`、`Example2_Cbbd` | 題目範例；`babad` 用 `AnyOf` 同時接受 `bab`、`aba` | 通過 |
+| `EdgeCases/*`（參數化，13 組） | 單一字元、沒有重複字元（要回傳 `a` 不是空字串）、貼齊左右邊界、偶數長度、全部相同、反轉陷阱 `abacdfgdcaba`、數字 | 通過 |
+| `MatchesBruteForceOnRandomStrings` | 20000 組長度 0～14、字母只有 `{a,b,c}` 的隨機字串（字母少才容易出現回文），固定種子；檢查回傳值是回文、是 `s` 的子字串、長度等於 O(n³) 暴力解 | 通過 |
+| `MaxLengthAllSame`、`MaxLengthPalindromeInMiddle` | n = 1000（題目上限），包含 O(n²) 最壞情況 `aaaa…a` | 通過 |
+
+18 個測試全部通過，總共 12 ms（g++ 12 Release，aarch64），輸出在 [logs/prob5-verify.log](logs/prob5-verify.log)。
+
+**測試有沒有用？** 把 §4.3 的第一版換進 `prob5.h` 跑同一套測試，18 個裡有 17 個失敗，只有碰巧答對的 `Example1_Babad` 通過。§4.3 列的三個 bug 都會被抓到。
 
 ## 6. 複雜度與延伸
 

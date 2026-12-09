@@ -1,16 +1,49 @@
-# prob5 驗證  2026-12-09 18:12:53  g++ 12 -O2  aarch64
-== 1. 固定測資 ==
-babad -> bab
-cbbd -> bb
-a -> a
-ab -> a
-aba -> aba
-abba -> abba
-racecar -> racecar
-aaaa -> aaaa
-abacdfgdcaba -> aba
-== 2. 隨機對拍（暴力 O(n^3)）==
-50000 組長度 0~14、字母 {a,b,c} 的字串，失敗 0 組
-== 3. 最壞情況耗時（n=1000，題目上限）==
-全部相同 aaaa...: 答案長度 1000，692 us
-隨機 a~z: 答案長度 5，6 us
+# prob5 gtest  2026-12-09 18:22:30  g++ 12 Release  googletest 1.12.1  aarch64
+Running main() from gmock_main.cc
+[==========] Running 18 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 5 tests from LongestPalindrome
+[ RUN      ] LongestPalindrome.Example1_Babad
+[       OK ] LongestPalindrome.Example1_Babad (0 ms)
+[ RUN      ] LongestPalindrome.Example2_Cbbd
+[       OK ] LongestPalindrome.Example2_Cbbd (0 ms)
+[ RUN      ] LongestPalindrome.MatchesBruteForceOnRandomStrings
+[       OK ] LongestPalindrome.MatchesBruteForceOnRandomStrings (10 ms)
+[ RUN      ] LongestPalindrome.MaxLengthAllSame
+[       OK ] LongestPalindrome.MaxLengthAllSame (0 ms)
+[ RUN      ] LongestPalindrome.MaxLengthPalindromeInMiddle
+[       OK ] LongestPalindrome.MaxLengthPalindromeInMiddle (0 ms)
+[----------] 5 tests from LongestPalindrome (12 ms total)
+
+[----------] 13 tests from EdgeCases/LongestPalindromeCases
+[ RUN      ] EdgeCases/LongestPalindromeCases.ReturnsExpected/SingleChar
+[       OK ] EdgeCases/LongestPalindromeCases.ReturnsExpected/SingleChar (0 ms)
+[ RUN      ] EdgeCases/LongestPalindromeCases.ReturnsExpected/NoRepeat
+[       OK ] EdgeCases/LongestPalindromeCases.ReturnsExpected/NoRepeat (0 ms)
+[ RUN      ] EdgeCases/LongestPalindromeCases.ReturnsExpected/AllDistinct
+[       OK ] EdgeCases/LongestPalindromeCases.ReturnsExpected/AllDistinct (0 ms)
+[ RUN      ] EdgeCases/LongestPalindromeCases.ReturnsExpected/OddWholeString
+[       OK ] EdgeCases/LongestPalindromeCases.ReturnsExpected/OddWholeString (0 ms)
+[ RUN      ] EdgeCases/LongestPalindromeCases.ReturnsExpected/OddWholeString7
+[       OK ] EdgeCases/LongestPalindromeCases.ReturnsExpected/OddWholeString7 (0 ms)
+[ RUN      ] EdgeCases/LongestPalindromeCases.ReturnsExpected/EvenWholeString
+[       OK ] EdgeCases/LongestPalindromeCases.ReturnsExpected/EvenWholeString (0 ms)
+[ RUN      ] EdgeCases/LongestPalindromeCases.ReturnsExpected/EvenPair
+[       OK ] EdgeCases/LongestPalindromeCases.ReturnsExpected/EvenPair (0 ms)
+[ RUN      ] EdgeCases/LongestPalindromeCases.ReturnsExpected/AtLeftEdge
+[       OK ] EdgeCases/LongestPalindromeCases.ReturnsExpected/AtLeftEdge (0 ms)
+[ RUN      ] EdgeCases/LongestPalindromeCases.ReturnsExpected/AtRightEdge
+[       OK ] EdgeCases/LongestPalindromeCases.ReturnsExpected/AtRightEdge (0 ms)
+[ RUN      ] EdgeCases/LongestPalindromeCases.ReturnsExpected/AllSameOdd
+[       OK ] EdgeCases/LongestPalindromeCases.ReturnsExpected/AllSameOdd (0 ms)
+[ RUN      ] EdgeCases/LongestPalindromeCases.ReturnsExpected/AllSameEven
+[       OK ] EdgeCases/LongestPalindromeCases.ReturnsExpected/AllSameEven (0 ms)
+[ RUN      ] EdgeCases/LongestPalindromeCases.ReturnsExpected/ReverseTrap
+[       OK ] EdgeCases/LongestPalindromeCases.ReturnsExpected/ReverseTrap (0 ms)
+[ RUN      ] EdgeCases/LongestPalindromeCases.ReturnsExpected/Digits
+[       OK ] EdgeCases/LongestPalindromeCases.ReturnsExpected/Digits (0 ms)
+[----------] 13 tests from EdgeCases/LongestPalindromeCases (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 18 tests from 2 test suites ran. (12 ms total)
+[  PASSED  ] 18 tests.

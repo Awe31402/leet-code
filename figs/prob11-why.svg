@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510">
+<rect width="100%" height="100%" fill="white"/>
+<text x="500.0" y="34" font-family="Noto Sans CJK TC" font-size="21" text-anchor="middle" fill="#111827" font-weight="bold">為什麼可以丟掉比較矮的那根？</text>
+<rect x="75.0" y="295" width="350" height="75" fill="#93c5fd" opacity="0.55"/>
+<rect x="61.0" y="295" width="28.0" height="75" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" opacity="1"/>
+<text x="75.0" y="386" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#4b5563" font-weight="normal">3</text>
+<rect x="131.0" y="245" width="28.0" height="125" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5" opacity="1"/>
+<text x="145.0" y="386" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#4b5563" font-weight="normal">5</text>
+<rect x="201.0" y="170" width="28.0" height="200" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5" opacity="1"/>
+<text x="215.0" y="386" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#4b5563" font-weight="normal">8</text>
+<rect x="271.0" y="270" width="28.0" height="100" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5" opacity="1"/>
+<text x="285.0" y="386" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#4b5563" font-weight="normal">4</text>
+<rect x="341.0" y="195" width="28.0" height="175" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5" opacity="1"/>
+<text x="355.0" y="386" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#4b5563" font-weight="normal">7</text>
+<rect x="411.0" y="220" width="28.0" height="150" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" opacity="1"/>
+<text x="425.0" y="386" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#4b5563" font-weight="normal">6</text>
+<text x="250" y="80" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">現在：left 高 3，right 高 6，寬 5</text>
+<text x="250" y="104" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#374151" font-weight="normal">面積 = min(3,6) × 5 = 15</text>
+<text x="250" y="420" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#dc2626" font-weight="bold">left 比較矮 → 它是卡住水位的那根</text>
+<text x="500" y="90" font-family="Noto Sans CJK TC" font-size="16" text-anchor="start" fill="#111827" font-weight="bold">left 跟 right 左邊任何一根 k 配，會怎樣？</text>
+<text x="500" y="140" font-family="Noto Sans CJK TC" font-size="15" text-anchor="start" fill="#111827" font-weight="normal">寬度：k − left  &lt;  right − left</text>
+<text x="830" y="140" font-family="Noto Sans CJK TC" font-size="14" text-anchor="start" fill="#dc2626" font-weight="bold">一定變窄</text>
+<text x="500" y="180" font-family="Noto Sans CJK TC" font-size="15" text-anchor="start" fill="#111827" font-weight="normal">高度：min(h[left], h[k])  ≤  h[left]</text>
+<text x="830" y="180" font-family="Noto Sans CJK TC" font-size="14" text-anchor="start" fill="#dc2626" font-weight="bold">不可能比 3 高</text>
+<text x="500" y="220" font-family="Noto Sans CJK TC" font-size="15" text-anchor="start" fill="#111827" font-weight="normal">面積：一定 ≤ 現在的 15</text>
+<text x="830" y="220" font-family="Noto Sans CJK TC" font-size="14" text-anchor="start" fill="#dc2626" font-weight="bold">所以全部不用算</text>
+<rect x="490" y="250" width="470" height="110" rx="8" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="725" y="282" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#16a34a" font-weight="bold">結論：left 已經用到最好了，可以直接丟掉 → ++left</text>
+<text x="725" y="312" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#374151" font-weight="normal">反過來，如果移高的 right：寬度變小、高度還是被 3 卡住</text>
+<text x="725" y="338" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#374151" font-weight="normal">只會更小，所以不能移高的</text>
+<text x="500.0" y="485" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">每一步丟掉一根柱子，n 根柱子最多 n − 1 步 → O(n)</text>
+</svg>

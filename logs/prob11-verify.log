@@ -1,0 +1,47 @@
+# prob11 驗證（g++ 11 -O2 -std=c++17, x86_64, 2026-12-10）
+== prob11.cpp main（-fsanitize=undefined,address）==
+49
+1
+16
+2
+
+== 編譯警告（-Wall -Wextra）==
+  prob11.cpp:9:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  prob11.cpp:10:35: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+
+== 固定測資 ==
+  [1,8,6,2,5,4,8,3,7] -> 49 (expect 49, brute 49)
+  [1,1] -> 1 (expect 1, brute 1)
+  [4,3,2,1,4] -> 16 (expect 16, brute 16)
+  [1,2,1] -> 2 (expect 2, brute 2)
+  [0,0] -> 0 (expect 0, brute 0)
+  [0,10000] -> 0 (expect 0, brute 0)
+  [10000,10000] -> 10000 (expect 10000, brute 10000)
+  [1,2,3,4,5] -> 6 (expect 6, brute 6)
+  [5,4,3,2,1] -> 6 (expect 6, brute 6)
+  [2,3,10,5,7,8,9] -> 36 (expect 36, brute 36)
+  [1,3,2,5,25,24,5] -> 24 (expect 24, brute 24)
+  [3,3,3,3] -> 9 (expect 9, brute 9)
+  [1,100,100,1] -> 100 (expect 100, brute 100)
+fixed fail = 0
+
+== 隨機對拍 ==
+  1000000 組 (seed 12345, n 2~201, 高度 0~10000 或 0~4)，失敗 0
+
+== 最大值 ==
+  n=100000 全部 10000 -> 999990000 (99999*10000=999990000, INT_MAX=2147483647)
+
+== 計時（隨機高度 0~10000）==
+  n=1000  雙指針 0 us   暴力 239 us   答案 9408980 相同
+  n=10000  雙指針 7 us   暴力 23331 us   答案 97960506 相同
+  n=100000  雙指針 71 us   暴力 2302274 us   答案 997271862 相同
+
+== 例 1 每一步 ==
+  step 1: left=0(h=1) right=8(h=7) area=8 best=8 -> 移left
+  step 2: left=1(h=8) right=8(h=7) area=49 best=49 -> 移right
+  step 3: left=1(h=8) right=7(h=3) area=18 best=49 -> 移right
+  step 4: left=1(h=8) right=6(h=8) area=40 best=49 -> 移right
+  step 5: left=1(h=8) right=5(h=4) area=16 best=49 -> 移right
+  step 6: left=1(h=8) right=4(h=5) area=15 best=49 -> 移right
+  step 7: left=1(h=8) right=3(h=2) area=4 best=49 -> 移right
+  step 8: left=1(h=8) right=2(h=6) area=6 best=49 -> 移right

@@ -1,0 +1,27 @@
+# prob1 驗證（g++ 12 -O2 -std=c++17, aarch64, 2026-12-10）
+== 原始 prob1.cpp 編譯 ==
+prob1.cpp:42:17: error: redeclaration of ‘std::vector<int> result’
+
+== 固定測資 ==
+nums=[2,7,11,15]                  target=9           -> [0,1]   OK
+nums=[3,2,4]                      target=6           -> [1,2]   OK
+nums=[3,3]                        target=6           -> [0,1]   OK
+nums=[3,2,3]                      target=6           -> [0,2]   OK
+nums=[-1,-2,-3,-4,-5]             target=-8          -> [2,4]   OK
+nums=[0,4,3,0]                    target=0           -> [0,3]   OK
+nums=[-1000000000,5,999999995]    target=1000000000  -> [1,2]   OK
+nums=[-1000000000,1000000000]     target=0           -> [0,1]   OK
+
+== 追蹤 nums=[3,2,4] target=6 ==
+  i=0 nums[i]=3 complement=3  map 裡沒有 -> 存進去
+  i=1 nums[i]=2 complement=4  map 裡沒有 -> 存進去
+  i=2 nums[i]=4 complement=2  map 裡有 -> 回傳
+
+== 對照：先存再查（錯誤寫法）nums=[3,2,4] target=6 ==
+  i=0 找到 complement=3 在 index 0 -> 回傳 [0,0]（同一個元素用了兩次）
+
+== 隨機 100000 組（長度 2..31，值 -20..20，保證有解，seed 12345）==
+失敗 0 組
+
+== 耗時 ==
+n=10000（題目上限），答案在最後兩個：[9998,9999]，1180 µs

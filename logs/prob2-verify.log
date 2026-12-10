@@ -1,0 +1,33 @@
+# prob2 驗證（g++ 12 -O2 -std=c++17, aarch64, 2026-12-10）
+== 固定測資 ==
+[2,4,3]            + [5,6,4]      -> [7,0,8]              OK
+[0]                + [0]          -> [0]                  OK
+[9,9,9,9,9,9,9]    + [9,9,9,9]    -> [8,9,9,9,0,0,0,1]    OK
+[5]                + [5]          -> [0,1]                OK
+[1,8]              + [0]          -> [1,8]                OK
+[9]                + [1,9,9]      -> [0,0,0,1]            OK
+
+== 追蹤 [9,9,9,9,9,9,9] + [9,9,9,9] ==
+  第0位：9 + 9 + carry 0 = 18 -> 寫 8，carry=1
+  第1位：9 + 9 + carry 1 = 19 -> 寫 9，carry=1
+  第2位：9 + 9 + carry 1 = 19 -> 寫 9，carry=1
+  第3位：9 + 9 + carry 1 = 19 -> 寫 9，carry=1
+  第4位：9 + 0 + carry 1 = 10 -> 寫 0，carry=1
+  第5位：9 + 0 + carry 1 = 10 -> 寫 0，carry=1
+  第6位：9 + 0 + carry 1 = 10 -> 寫 0，carry=1
+  第7位：0 + 0 + carry 1 =  1 -> 寫 1，carry=0   <- 兩條都走完，只剩 carry
+
+== 隨機 100000 組（每條 1..100 位，沒有前導零，seed 12345），跟逐位加法對照 ==
+失敗 0 組
+
+== 原始 prob2.cpp 用 -fsanitize=address 跑（LeakSanitizer 摘要）==
+7 0 8 
+Direct leak of 16 byte(s) in 1 object(s) allocated from:
+Direct leak of 16 byte(s) in 1 object(s) allocated from:
+Direct leak of 16 byte(s) in 1 object(s) allocated from:
+Indirect leak of 32 byte(s) in 2 object(s) allocated from:
+Indirect leak of 16 byte(s) in 1 object(s) allocated from:
+Indirect leak of 16 byte(s) in 1 object(s) allocated from:
+Indirect leak of 16 byte(s) in 1 object(s) allocated from:
+Indirect leak of 16 byte(s) in 1 object(s) allocated from:
+SUMMARY: AddressSanitizer: 144 byte(s) leaked in 9 allocation(s).

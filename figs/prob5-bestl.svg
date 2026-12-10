@@ -50,5 +50,5 @@
 <text x="424" y="256" font-family="Noto Sans CJK TC" font-size="14" text-anchor="start" fill="#111827" font-weight="normal">i 是左半的中心，左邊有 4/2 − 1 = 1 個 = (4−1)/2（整數除法）</text>
 <text x="424" y="278" font-family="Noto Sans CJK TC" font-size="14" text-anchor="start" fill="#111827" font-weight="normal">→ 起點 = 2 − 1 = 1</text>
 <rect x="20" y="340" width="780" height="40" rx="8" fill="#fffbeb" stroke="#d97706"/>
-<text x="36" y="366" font-family="Noto Sans CJK TC" font-size="15" text-anchor="start" fill="#111827" font-weight="bold">兩種情況都是 bestL = i − (len−1)/2，所以 prob5.h:28 一行就夠，不用分開寫</text>
+<text x="36" y="366" font-family="Noto Sans CJK TC" font-size="15" text-anchor="start" fill="#111827" font-weight="bold">兩種情況都是 bestL = i − (len−1)/2，所以 prob5.cpp:28 一行就夠，不用分開寫</text>
 </svg>

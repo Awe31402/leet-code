@@ -1,5 +1,4 @@
-#pragma once
-#include <algorithm>
+#include <iostream>
 #include <string>
 using namespace std;
 
@@ -32,3 +31,12 @@ public:
         return s.substr(bestL, bestLen);
     }
 };
+
+
+int main(void)
+{
+    Solution solution;
+    cout << solution.longestPalindrome("babad") << endl;
+    cout << solution.longestPalindrome("cbbd") << endl;
+    return 0;
+}

@@ -1,0 +1,62 @@
+# prob9 驗證（g++ 11 -O2 -std=c++17 -fsanitize=undefined, x86_64, 2026-12-10）
+== prob9.cpp main ==
+1
+0
+0
+0
+
+== 固定測資 ==
+  0 -> true
+  1 -> true
+  9 -> true
+  10 -> false
+  11 -> true
+  22 -> true
+  100 -> false
+  101 -> true
+  121 -> true
+  -121 -> false
+  -101 -> false
+  1001 -> true
+  1221 -> true
+  12321 -> true
+  123 -> false
+  1000021 -> false
+  2147447412 -> true
+  2147483647 -> false
+  -2147483648 -> false
+  -1 -> false
+  1000000001 -> true
+  1234567899 -> false
+  1999999991 -> true
+  2000000002 -> true
+  2147447413 -> false
+== 隨機對拍 100 萬組（seed 12345，1/4 是 5 位數以內，1/4 刻意造回文）==
+  本解失敗 0 組；反轉一半解失敗 0 組
+
+== overflow 公式 vs prob7 寫法（digit 0～9；result 在 0～214748300 每 997 取一個，214748300～INT_MAX 全部）==
+  比了 1934888783 組 (result, digit)：兩種寫法不同 0 組；跟 long long 真值不同 0 組
+  digit=0：(INT_MAX - digit) / 10 = 214748364
+  digit=1：(INT_MAX - digit) / 10 = 214748364
+  digit=2：(INT_MAX - digit) / 10 = 214748364
+  digit=3：(INT_MAX - digit) / 10 = 214748364
+  digit=4：(INT_MAX - digit) / 10 = 214748364
+  digit=5：(INT_MAX - digit) / 10 = 214748364
+  digit=6：(INT_MAX - digit) / 10 = 214748364
+  digit=7：(INT_MAX - digit) / 10 = 214748364
+  digit=8：(INT_MAX - digit) / 10 = 214748363
+  digit=9：(INT_MAX - digit) / 10 = 214748363
+
+== 拿掉 overflow 檢查，第一筆改成 1000000003，一般 -O2 ==
+0
+
+== 同上，-fsanitize=undefined ==
+n9.cpp:24:31: runtime error: signed integer overflow: 300000000 * 10 cannot be represented in type 'int'
+exit 1
+
+# 以下不開 sanitizer（-O2），單執行緒
+== 0～INT_MAX 全部掃一次（2147483648 個）==
+  回文數 121474 個
+  本解失敗 0；反轉一半解失敗 0
+  反轉後超過 INT_MAX 的有 901063402 個；拿掉 overflow 檢查、讓它繞回去時，繞回來剛好等於原數的有 0 個
+  耗時 47.5 s（每個數跑本解、反轉一半解、long long 參考解各一次）

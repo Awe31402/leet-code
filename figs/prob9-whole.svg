@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="500.0" y="34" font-family="Noto Sans CJK TC" font-size="21" text-anchor="middle" fill="#111827" font-weight="bold">本解：整個數字反轉，再跟原數比</text>
+<text x="70" y="80" font-family="Noto Sans CJK TC" font-size="18" text-anchor="start" fill="#111827" font-weight="bold">x = 121</text>
+<text x="130" y="114" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#4b5563" font-weight="bold">x</text>
+<text x="230" y="114" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#4b5563" font-weight="bold">digit</text>
+<text x="360" y="114" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#4b5563" font-weight="bold">reverse</text>
+<rect x="80" y="126" width="100" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="130.0" y="154.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">121</text>
+<rect x="200" y="126" width="60" height="44" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="230.0" y="154.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">1</text>
+<rect x="290" y="126" width="140" height="44" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="360.0" y="154.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">1</text>
+<rect x="80" y="180" width="100" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="130.0" y="208.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">12</text>
+<rect x="200" y="180" width="60" height="44" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="230.0" y="208.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">2</text>
+<rect x="290" y="180" width="140" height="44" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="360.0" y="208.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">12</text>
+<rect x="80" y="234" width="100" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="130.0" y="262.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">1</text>
+<rect x="200" y="234" width="60" height="44" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="230.0" y="262.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">1</text>
+<rect x="290" y="234" width="140" height="44" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="360.0" y="262.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">121</text>
+<text x="255" y="314" font-family="Noto Sans CJK TC" font-size="18" text-anchor="middle" fill="#16a34a" font-weight="bold">121 == 121 → true</text>
+<text x="560" y="80" font-family="Noto Sans CJK TC" font-size="18" text-anchor="start" fill="#111827" font-weight="bold">x = 10</text>
+<text x="620" y="114" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#4b5563" font-weight="bold">x</text>
+<text x="720" y="114" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#4b5563" font-weight="bold">digit</text>
+<text x="850" y="114" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#4b5563" font-weight="bold">reverse</text>
+<rect x="570" y="126" width="100" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="620.0" y="154.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">10</text>
+<rect x="690" y="126" width="60" height="44" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="720.0" y="154.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">0</text>
+<rect x="780" y="126" width="140" height="44" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="850.0" y="154.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">0</text>
+<rect x="570" y="180" width="100" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="620.0" y="208.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">1</text>
+<rect x="690" y="180" width="60" height="44" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="720.0" y="208.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">1</text>
+<rect x="780" y="180" width="140" height="44" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="850.0" y="208.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">1</text>
+<text x="745" y="260" font-family="Noto Sans CJK TC" font-size="18" text-anchor="middle" fill="#dc2626" font-weight="bold">1 != 10 → false</text>
+<text x="745" y="330" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">尾巴是 0 的正數，反轉後 0 跑到最前面消失，一定不是回文</text>
+<rect x="70" y="390" width="860" height="120" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="500.0" y="456.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold"></text>
+<text x="500" y="425" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">為什麼反轉溢位時可以直接回傳 false？</text>
+<text x="500" y="457" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#374151" font-weight="normal">回文反轉後就是自己，而自己 ≤ INT_MAX；反轉會超過 INT_MAX 的數，一定不是回文</text>
+<text x="500" y="487" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#374151" font-weight="normal">例：1000000003 → 3000000001 &gt; INT_MAX，所以不用算完就知道答案</text>
+</svg>

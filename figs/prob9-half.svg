@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="530" viewBox="0 0 1000 530">
+<rect width="100%" height="100%" fill="white"/>
+<text x="500.0" y="34" font-family="Noto Sans CJK TC" font-size="21" text-anchor="middle" fill="#111827" font-weight="bold">延伸：只反轉後半，x ≤ reverse 時停，根本不會溢位</text>
+<text x="60" y="80" font-family="Noto Sans CJK TC" font-size="18" text-anchor="start" fill="#111827" font-weight="bold">x = 1221</text>
+<text x="130" y="114" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#4b5563" font-weight="bold">x（前半）</text>
+<text x="300" y="114" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#4b5563" font-weight="bold">reverse（後半倒過來）</text>
+<rect x="70" y="126" width="120" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="130.0" y="154.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">1221</text>
+<rect x="230" y="126" width="140" height="44" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="300.0" y="154.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">0</text>
+<text x="390" y="154" font-family="Noto Sans CJK TC" font-size="13" text-anchor="start" fill="#6b7280" font-weight="normal">x &gt; reverse，繼續</text>
+<rect x="70" y="180" width="120" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="130.0" y="208.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">122</text>
+<rect x="230" y="180" width="140" height="44" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="300.0" y="208.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">1</text>
+<text x="390" y="208" font-family="Noto Sans CJK TC" font-size="13" text-anchor="start" fill="#6b7280" font-weight="normal">x &gt; reverse，繼續</text>
+<rect x="70" y="234" width="120" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="130.0" y="262.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">12</text>
+<rect x="230" y="234" width="140" height="44" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="300.0" y="262.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">12</text>
+<text x="390" y="262" font-family="Noto Sans CJK TC" font-size="13" text-anchor="start" fill="#16a34a" font-weight="bold">停（x ≤ reverse）</text>
+<text x="70" y="314" font-family="Noto Sans CJK TC" font-size="15" text-anchor="start" fill="#16a34a" font-weight="bold">偶數位：x == reverse（12 == 12）→ true</text>
+<text x="70" y="338" font-family="Noto Sans CJK TC" font-size="13" text-anchor="start" fill="#6b7280" font-weight="normal"></text>
+<text x="540" y="80" font-family="Noto Sans CJK TC" font-size="18" text-anchor="start" fill="#111827" font-weight="bold">x = 12321</text>
+<text x="610" y="114" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#4b5563" font-weight="bold">x（前半）</text>
+<text x="780" y="114" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#4b5563" font-weight="bold">reverse（後半倒過來）</text>
+<rect x="550" y="126" width="120" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="610.0" y="154.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">12321</text>
+<rect x="710" y="126" width="140" height="44" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="780.0" y="154.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">0</text>
+<text x="870" y="154" font-family="Noto Sans CJK TC" font-size="13" text-anchor="start" fill="#6b7280" font-weight="normal">x &gt; reverse，繼續</text>
+<rect x="550" y="180" width="120" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="610.0" y="208.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">1232</text>
+<rect x="710" y="180" width="140" height="44" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="780.0" y="208.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">1</text>
+<text x="870" y="208" font-family="Noto Sans CJK TC" font-size="13" text-anchor="start" fill="#6b7280" font-weight="normal">x &gt; reverse，繼續</text>
+<rect x="550" y="234" width="120" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="610.0" y="262.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">123</text>
+<rect x="710" y="234" width="140" height="44" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="780.0" y="262.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">12</text>
+<text x="870" y="262" font-family="Noto Sans CJK TC" font-size="13" text-anchor="start" fill="#6b7280" font-weight="normal">x &gt; reverse，繼續</text>
+<rect x="550" y="288" width="120" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="610.0" y="316.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">12</text>
+<rect x="710" y="288" width="140" height="44" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="780.0" y="316.12" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">123</text>
+<text x="870" y="316" font-family="Noto Sans CJK TC" font-size="13" text-anchor="start" fill="#16a34a" font-weight="bold">停（x ≤ reverse）</text>
+<text x="550" y="368" font-family="Noto Sans CJK TC" font-size="15" text-anchor="start" fill="#16a34a" font-weight="bold">奇數位：x == reverse / 10（12 == 123 / 10）→ true</text>
+<text x="550" y="392" font-family="Noto Sans CJK TC" font-size="13" text-anchor="start" fill="#6b7280" font-weight="normal">中間那一位不用比，丟掉</text>
+<text x="500.0" y="480" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#111827" font-weight="bold">reverse 最多只有一半的位數（≤ 5 位），永遠在 int 範圍內，不需要 overflow 檢查</text>
+<text x="500.0" y="508" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#6b7280" font-weight="normal">要先排除尾巴是 0 的正數（例：10 → x = 0、reverse = 1，會被誤判成 0 == 1 / 10）</text>
+</svg>

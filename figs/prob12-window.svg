@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="540" viewBox="0 0 820 540">
+<rect width="100%" height="100%" fill="white"/>
+<text x="410" y="34" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#111827" font-weight="bold">symbols[] 上的滑動視窗：每一位用三個字母</text>
+<text x="150" y="100" font-family="Noto Sans CJK TC" font-size="16" text-anchor="end" fill="#4b5563" font-weight="bold">symbols[]</text>
+<rect x="170" y="70" width="44" height="44" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="192.0" y="99.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#111827" font-weight="bold">I</text>
+<text x="192.0" y="132" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">0</text>
+<rect x="218" y="70" width="44" height="44" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="240.0" y="99.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#111827" font-weight="bold">V</text>
+<text x="240.0" y="132" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">1</text>
+<rect x="266" y="70" width="44" height="44" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="288.0" y="99.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#111827" font-weight="bold">X</text>
+<text x="288.0" y="132" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">2</text>
+<rect x="314" y="70" width="44" height="44" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="336.0" y="99.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#111827" font-weight="bold">L</text>
+<text x="336.0" y="132" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">3</text>
+<rect x="362" y="70" width="44" height="44" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="384.0" y="99.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#111827" font-weight="bold">C</text>
+<text x="384.0" y="132" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">4</text>
+<rect x="410" y="70" width="44" height="44" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="432.0" y="99.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#111827" font-weight="bold">D</text>
+<text x="432.0" y="132" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">5</text>
+<rect x="458" y="70" width="44" height="44" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="480.0" y="99.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#111827" font-weight="bold">M</text>
+<text x="480.0" y="132" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">6</text>
+<rect x="506" y="70" width="44" height="44" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="528.0" y="99.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#9ca3af" font-weight="bold">?</text>
+<text x="528.0" y="132" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">7</text>
+<rect x="554" y="70" width="44" height="44" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="576.0" y="99.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#9ca3af" font-weight="bold">?</text>
+<text x="576.0" y="132" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">8</text>
+<text x="550" y="152" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#dc2626" font-weight="normal">陣列只有 0..6</text>
+<text x="150" y="202" font-family="Noto Sans CJK TC" font-size="16" text-anchor="end" fill="#111827" font-weight="bold">個位  i = 0</text>
+<rect x="170" y="180" width="44" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="192.0" y="209.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#111827" font-weight="bold">I</text>
+<text x="192.0" y="240" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#2563eb" font-weight="bold">一</text>
+<rect x="218" y="180" width="44" height="44" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="240.0" y="209.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#111827" font-weight="bold">V</text>
+<text x="240.0" y="240" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#d97706" font-weight="bold">五</text>
+<rect x="266" y="180" width="44" height="44" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="288.0" y="209.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#111827" font-weight="bold">X</text>
+<text x="288.0" y="240" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#16a34a" font-weight="bold">十</text>
+<text x="618" y="208" font-family="Noto Sans CJK TC" font-size="15" text-anchor="start" fill="#111827" font-weight="normal">= 1, 5, 10</text>
+<text x="150" y="274" font-family="Noto Sans CJK TC" font-size="16" text-anchor="end" fill="#111827" font-weight="bold">十位  i = 2</text>
+<rect x="266" y="252" width="44" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="288.0" y="281.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#111827" font-weight="bold">X</text>
+<text x="288.0" y="312" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#2563eb" font-weight="bold">一</text>
+<rect x="314" y="252" width="44" height="44" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="336.0" y="281.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#111827" font-weight="bold">L</text>
+<text x="336.0" y="312" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#d97706" font-weight="bold">五</text>
+<rect x="362" y="252" width="44" height="44" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="384.0" y="281.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#111827" font-weight="bold">C</text>
+<text x="384.0" y="312" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#16a34a" font-weight="bold">十</text>
+<text x="618" y="280" font-family="Noto Sans CJK TC" font-size="15" text-anchor="start" fill="#111827" font-weight="normal">= 10, 50, 100</text>
+<text x="150" y="346" font-family="Noto Sans CJK TC" font-size="16" text-anchor="end" fill="#111827" font-weight="bold">百位  i = 4</text>
+<rect x="362" y="324" width="44" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="384.0" y="353.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#111827" font-weight="bold">C</text>
+<text x="384.0" y="384" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#2563eb" font-weight="bold">一</text>
+<rect x="410" y="324" width="44" height="44" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="432.0" y="353.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#111827" font-weight="bold">D</text>
+<text x="432.0" y="384" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#d97706" font-weight="bold">五</text>
+<rect x="458" y="324" width="44" height="44" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="480.0" y="353.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#111827" font-weight="bold">M</text>
+<text x="480.0" y="384" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#16a34a" font-weight="bold">十</text>
+<text x="618" y="352" font-family="Noto Sans CJK TC" font-size="15" text-anchor="start" fill="#111827" font-weight="normal">= 100, 500, 1000</text>
+<text x="150" y="418" font-family="Noto Sans CJK TC" font-size="16" text-anchor="end" fill="#111827" font-weight="bold">千位  i = 6</text>
+<rect x="458" y="396" width="44" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="480.0" y="425.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#111827" font-weight="bold">M</text>
+<text x="480.0" y="456" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#2563eb" font-weight="bold">一</text>
+<rect x="506" y="396" width="44" height="44" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="528.0" y="425.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#9ca3af" font-weight="bold">?</text>
+<text x="528.0" y="456" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#d97706" font-weight="bold">五</text>
+<rect x="554" y="396" width="44" height="44" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="576.0" y="425.92" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#9ca3af" font-weight="bold">?</text>
+<text x="576.0" y="456" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#16a34a" font-weight="bold">十</text>
+<text x="618" y="414" font-family="Noto Sans CJK TC" font-size="15" text-anchor="start" fill="#dc2626" font-weight="normal">千位只有 0~3（≤ 3999）</text>
+<text x="618" y="436" font-family="Noto Sans CJK TC" font-size="15" text-anchor="start" fill="#dc2626" font-weight="normal">只用「一」，碰不到 7、8</text>
+<rect x="20" y="480" width="780" height="40" rx="8" fill="#fffbeb" stroke="#d97706"/>
+<text x="36" y="506" font-family="Noto Sans CJK TC" font-size="15" text-anchor="start" fill="#111827" font-weight="bold">相鄰兩位共用一個字母（X、C、M 既是下一位的「十」，也是上一位的「一」）→ 所以 i += 2</text>
+</svg>

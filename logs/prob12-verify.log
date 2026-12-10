@@ -1,0 +1,25 @@
+# prob12 驗證  2026-12-10 11:42:13  g++ 12 -O2 -fsanitize=address,undefined  aarch64
+== 1. 題目範例 ==
+3749 -> MMMDCCXLIX
+58 -> LVIII
+1994 -> MCMXCIV
+== 2. 邊界與每種位數字 ==
+1 -> I
+3 -> III
+4 -> IV
+5 -> V
+8 -> VIII
+9 -> IX
+10 -> X
+40 -> XL
+90 -> XC
+400 -> CD
+900 -> CM
+1000 -> M
+3888 -> MMMDCCCLXXXVIII
+3999 -> MMMCMXCIX
+== 3. 窮舉 1..3999 ==
+跟 13 值貪婪解不同：0 個；轉回整數不相等：0 個
+最長輸出：3888 -> MMMDCCCLXXXVIII（15 個字元）
+== 4. 題目範圍外：4000（不在 1..3999 內，只是確認盲點；另外用 -g -fsanitize=address 編）==
+4000 -> M   （應該是 MMMM；千位 digit=4 讀到 symbols[7]，越界，ASan 沒報錯）

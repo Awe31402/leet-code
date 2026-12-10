@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text x="500.0" y="34" font-family="Noto Sans CJK TC" font-size="21" text-anchor="middle" fill="#111827" font-weight="bold">result 一律當正數累加，結尾才變號；溢位時直接回傳上下限</text>
+<text x="150" y="82" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#4b5563" font-weight="bold">輸入</text>
+<text x="420" y="82" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#4b5563" font-weight="bold">最後一步</text>
+<text x="670" y="82" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#4b5563" font-weight="bold">overflow(result, digit)</text>
+<text x="885" y="82" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#4b5563" font-weight="bold">回傳</text>
+<text x="150" y="129" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">"2147483647"</text>
+<rect x="300" y="100" width="240" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="420.0" y="127.76" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">214748364 × 10 + 7</text>
+<rect x="570" y="100" width="200" height="44" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="670.0" y="127.4" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#111827" font-weight="bold">7 ≤ 7，安全</text>
+<text x="885" y="129" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">2147483647</text>
+<text x="150" y="189" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">"2147483648"</text>
+<rect x="300" y="160" width="240" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="420.0" y="187.76" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">214748364 × 10 + 8</text>
+<rect x="570" y="160" width="200" height="44" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="670.0" y="187.4" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#111827" font-weight="bold">8 &gt; 7，溢位</text>
+<text x="885" y="189" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">INT_MAX</text>
+<text x="150" y="249" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">"-2147483647"</text>
+<rect x="300" y="220" width="240" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="420.0" y="247.76" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">214748364 × 10 + 7</text>
+<rect x="570" y="220" width="200" height="44" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="670.0" y="247.4" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#111827" font-weight="bold">安全，最後 -result</text>
+<text x="885" y="249" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">-2147483647</text>
+<text x="150" y="309" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">"-2147483648"</text>
+<rect x="300" y="280" width="240" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="420.0" y="307.76" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">214748364 × 10 + 8</text>
+<rect x="570" y="280" width="200" height="44" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="670.0" y="307.4" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#111827" font-weight="bold">8 &gt; 7，溢位</text>
+<text x="885" y="309" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">INT_MIN ✔</text>
+<text x="500.0" y="368" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#111827" font-weight="bold">"-2147483648" 其實沒有超出 int，但正數 result 裝不下 2147483648，所以走溢位那條路。</text>
+<text x="500.0" y="396" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#111827" font-weight="bold">剛好「夾到下限」的值就是 INT_MIN 本身，答案碰巧是對的（黃色）。</text>
+<text x="500.0" y="426" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#6b7280" font-weight="normal">因為 result 永遠 ≥ 0，overflow 的負數那個 if 在這題不會成立</text>
+</svg>

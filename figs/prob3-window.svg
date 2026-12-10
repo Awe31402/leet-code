@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="430" viewBox="0 0 860 430">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#dc2626"/></marker></defs>
+<text x="430" y="34" font-family="Noto Sans CJK TC" font-size="22" text-anchor="middle" fill="#111827" font-weight="bold">滑動窗口：end 每步右移一格，start 只會往右</text>
+<text x="270.0" y="70" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">0</text>
+<text x="314.0" y="70" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">1</text>
+<text x="358.0" y="70" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">2</text>
+<text x="402.0" y="70" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">3</text>
+<text x="446.0" y="70" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">4</text>
+<text x="490.0" y="70" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">5</text>
+<text x="534.0" y="70" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">6</text>
+<text x="578.0" y="70" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">7</text>
+<rect x="250" y="80" width="40" height="40" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="270.0" y="107.2" font-family="Noto Sans CJK TC" font-size="20" text-anchor="middle" fill="#111827" font-weight="bold">a</text>
+<rect x="294" y="80" width="40" height="40" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="314.0" y="107.2" font-family="Noto Sans CJK TC" font-size="20" text-anchor="middle" fill="#111827" font-weight="bold">b</text>
+<rect x="338" y="80" width="40" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="358.0" y="107.2" font-family="Noto Sans CJK TC" font-size="20" text-anchor="middle" fill="#111827" font-weight="bold">c</text>
+<rect x="382" y="80" width="40" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="402.0" y="107.2" font-family="Noto Sans CJK TC" font-size="20" text-anchor="middle" fill="#111827" font-weight="bold">a</text>
+<rect x="426" y="80" width="40" height="40" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="446.0" y="107.2" font-family="Noto Sans CJK TC" font-size="20" text-anchor="middle" fill="#111827" font-weight="bold">b</text>
+<rect x="470" y="80" width="40" height="40" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="490.0" y="107.2" font-family="Noto Sans CJK TC" font-size="20" text-anchor="middle" fill="#111827" font-weight="bold">c</text>
+<rect x="514" y="80" width="40" height="40" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="534.0" y="107.2" font-family="Noto Sans CJK TC" font-size="20" text-anchor="middle" fill="#111827" font-weight="bold">b</text>
+<rect x="558" y="80" width="40" height="40" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="578.0" y="107.2" font-family="Noto Sans CJK TC" font-size="20" text-anchor="middle" fill="#111827" font-weight="bold">b</text>
+<text x="234" y="107" font-family="Noto Sans CJK TC" font-size="18" text-anchor="end" fill="#4b5563" font-weight="bold">s</text>
+<text x="358.0" y="144" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#2563eb" font-weight="bold">start</text>
+<text x="446.0" y="144" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#16a34a" font-weight="bold">end</text>
+<text x="612" y="107" font-family="Noto Sans CJK TC" font-size="15" text-anchor="start" fill="#2563eb" font-weight="normal">窗口 = s[start..end]</text>
+<text x="234" y="224" font-family="Noto Sans CJK TC" font-size="16" text-anchor="end" fill="#4b5563" font-weight="bold">charIndexMap</text>
+<text x="234" y="244" font-family="Noto Sans CJK TC" font-size="13" text-anchor="end" fill="#6b7280" font-weight="normal">（處理 end=4 之前）</text>
+<rect x="250" y="202" width="130" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="315" y="230" font-family="Noto Sans CJK TC" font-size="18" text-anchor="middle" fill="#111827" font-weight="bold">'a' → 3</text>
+<text x="315" y="268" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#2563eb" font-weight="normal">窗口內</text>
+<rect x="400" y="202" width="130" height="44" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="465" y="230" font-family="Noto Sans CJK TC" font-size="18" text-anchor="middle" fill="#111827" font-weight="bold">'b' → 1</text>
+<text x="465" y="268" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">窗口外（舊紀錄）</text>
+<rect x="550" y="202" width="130" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="615" y="230" font-family="Noto Sans CJK TC" font-size="18" text-anchor="middle" fill="#111827" font-weight="bold">'c' → 2</text>
+<text x="615" y="268" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#2563eb" font-weight="normal">窗口內</text>
+<text x="430" y="330" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">map 只記「最後一次出現在哪」，start 右移時不會刪掉左邊的紀錄</text>
+<text x="430" y="358" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="bold">所以查到 map[c] 時，要先問：這個位置還在窗口裡嗎？（map[c] &gt;= start）</text>
+<text x="430" y="392" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#4b5563" font-weight="normal">在窗口內 → start = map[c] + 1 縮窗；在窗口外 → 當作沒看過</text>
+</svg>

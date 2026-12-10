@@ -11,7 +11,9 @@ public:
         for (int i = 0; i < nums.size(); ++i) {
             int complement = target - nums[i];
             
-            if (numMap.find(complement) != numMap.end()) {
+            bool complementExists = numMap.find(complement) != numMap.end();
+
+            if (complementExists) {
                 return {numMap[complement], i}; // Return indices of the two numbers
             }
             numMap[nums[i]] = i; // Store the number and its index

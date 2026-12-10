@@ -36,8 +36,8 @@
 
 ### 2.1 檔案地圖
 
-    prob1.cpp                ---- 解答（Solution::twoSum）＋ main 跑兩個範例（目前編譯不過，見 §4.3）
-    logs/prob1-verify.log    ---- 驗證輸出（編譯錯誤、固定測資、追蹤、隨機測試、耗時）
+    prob1.cpp                ---- 解答（Solution::twoSum）＋ main 跑兩個範例
+    logs/prob1-verify.log    ---- 驗證輸出（main 執行結果、固定測資、追蹤、隨機測試、耗時）
     figs/prob1-*.svg / .png  ---- 筆記用圖；figs/prob1-figs.py 產生 svg 並轉 png
 
 ## 3. 總流程
@@ -68,7 +68,10 @@
 
             // 一定要先查再存：這時 numMap 還沒有 nums[i]，
             // 所以 nums[i] 不會跟自己配對（例如 [3,2,4]、target=6 的 3）
-            if (numMap.find(complement) != numMap.end()) {
+            // 把判斷抽成有名字的 bool，if 讀起來就是一句話
+            bool complementExists = numMap.find(complement) != numMap.end();
+
+            if (complementExists) {
                 // find 找到後又用 [] 查一次，查了兩次表（見 §6）
                 return {numMap[complement], i};
             }
@@ -89,19 +92,34 @@
 
 再看 `[3, 3]`、`target = 6`：i=0 時表是空的，沒找到，存 `3 → 0`；i=1 時查到 `3 → 0`，回傳 `[0, 1]`。重複值剛好也被這個順序處理掉。
 
-### 4.3 main 編譯不過（[prob1.cpp:42](prob1.cpp#L42)）
+### 4.3 可讀性修改與 main 的重複宣告（[prob1.cpp:14](prob1.cpp#L14)、[prob1.cpp:44](prob1.cpp#L44)）
+
+第二版做了兩個修改，演算法沒有變。
+
+**1. 把查表條件抽成具名 bool**
 
 ```cpp
-    vector<int> result = solution.twoSum(nums, target);   // 第 36 行，第一次宣告
-    ...
-    vector<int> result = solution.twoSum(nums, target);   // 第 42 行，同一個 scope 又宣告一次
+            // 第一版：條件直接寫在 if 裡，要自己解讀 find != end 是什麼意思
+            if (numMap.find(complement) != numMap.end()) {
+
+            // 第二版：先給條件一個名字，if 讀起來就是「如果 complement 存在」
+            bool complementExists = numMap.find(complement) != numMap.end();
+            if (complementExists) {
 ```
+
+`find(x) != end()` 是 C++ 的慣用寫法，但要多想一步才知道它在問「x 在不在表裡」。抽成 `complementExists` 之後，名字直接說出意圖。編譯器會把這個 bool 最佳化掉，不影響效能。（第一次抽出來時拼成了 `complememtExists`，已改正。）
+
+另一種寫法是 `numMap.count(complement)`（回傳 0 或 1），或 C++20 的 `numMap.contains(complement)`，本身就讀得懂，不用另外取名字。
+
+**2. 修掉 main 的重複宣告**
+
+第一版第二個範例照抄第一段，連型別一起複製了，編譯不過：
 
 ```
 prob1.cpp:42:17: error: redeclaration of 'std::vector<int> result'
 ```
 
-第二個範例照抄第一段，連型別一起複製了。改成 `result = solution.twoSum(nums, target);`（去掉 `vector<int>`）即可。`Solution::twoSum` 本身沒問題，驗證是把 `Solution` 抽出來另外測的。
+第二版改成 `result = solution.twoSum(nums, target);`（去掉 `vector<int>`），現在可以編譯，兩個範例輸出 `0 1`、`1 2`。
 
 ## 5. 驗證
 
@@ -109,6 +127,7 @@ prob1.cpp:42:17: error: redeclaration of 'std::vector<int> result'
 
 | 實驗 | 怎麼做 | 看到什麼 |
 |---|---|---|
+| main | 直接編譯執行 `prob1.cpp` | 輸出 `0 1`、`1 2`，跟題目範例一致 |
 | 固定測資 | 題目範例，加上重複值 `[3,3]`、`[3,2,3]`、全負數、含 0、`±10^9` 邊界 | 全部正確；`[-10^9, 5, 999999995]`、target = 10⁹ 時 complement 算到 2×10⁹，沒有溢位 |
 | 追蹤 | 印出 `[3,2,4]` 每一步的 complement 和查表結果 | i=2 查到 2 → 1，回傳 `[1,2]` |
 | 對照 | 先存再查的寫法跑同一筆 | 回傳 `[0,0]`，同一個元素用了兩次 |
@@ -127,7 +146,7 @@ prob1.cpp:42:17: error: redeclaration of 'std::vector<int> result'
 - 換個問法：不是找「誰跟我配」，而是查「我需要的 `target - nums[i]` 前面出現過嗎」
 - 表裡只放 i 左邊的數；**先查再存**，自然不會自己配自己，重複值也一起處理掉
 - 範圍 ±10⁹ 相減最多 ±2×10⁹，還在 int 內
-- `main` 第 42 行重複宣告 `result`，編譯不過；去掉型別就好
+- 條件抽成具名 bool（`complementExists`），讓 if 直接說出意圖；第一版 `main` 重複宣告 `result` 的編譯錯誤已修掉
 - 一句話：與其兩兩配對，不如記住看過什麼，讓答案自己找上門
 
 ## 參考

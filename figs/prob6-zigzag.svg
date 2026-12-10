@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/></marker><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#dc2626"/></marker></defs>
+<text x="500.0" y="34" font-family="Noto Sans CJK TC" font-size="21" text-anchor="middle" fill="#111827" font-weight="bold">"PAYPALISHIRING"，numRows = 4：rowIndex 在 0 和 3 之間來回彈</text>
+<text x="126" y="106" font-family="Noto Sans CJK TC" font-size="15" text-anchor="end" fill="#4b5563" font-weight="bold">rows[0]</text>
+<text x="126" y="164" font-family="Noto Sans CJK TC" font-size="15" text-anchor="end" fill="#4b5563" font-weight="bold">rows[1]</text>
+<text x="126" y="222" font-family="Noto Sans CJK TC" font-size="15" text-anchor="end" fill="#4b5563" font-weight="bold">rows[2]</text>
+<text x="126" y="280" font-family="Noto Sans CJK TC" font-size="15" text-anchor="end" fill="#4b5563" font-weight="bold">rows[3]</text>
+<line x1="170.0" y1="100.0" x2="222.0" y2="158.0" stroke="#d1d5db" stroke-width="2"/>
+<line x1="222.0" y1="158.0" x2="274.0" y2="216.0" stroke="#d1d5db" stroke-width="2"/>
+<line x1="274.0" y1="216.0" x2="326.0" y2="274.0" stroke="#d1d5db" stroke-width="2"/>
+<line x1="326.0" y1="274.0" x2="378.0" y2="216.0" stroke="#d1d5db" stroke-width="2"/>
+<line x1="378.0" y1="216.0" x2="430.0" y2="158.0" stroke="#d1d5db" stroke-width="2"/>
+<line x1="430.0" y1="158.0" x2="482.0" y2="100.0" stroke="#d1d5db" stroke-width="2"/>
+<line x1="482.0" y1="100.0" x2="534.0" y2="158.0" stroke="#d1d5db" stroke-width="2"/>
+<line x1="534.0" y1="158.0" x2="586.0" y2="216.0" stroke="#d1d5db" stroke-width="2"/>
+<line x1="586.0" y1="216.0" x2="638.0" y2="274.0" stroke="#d1d5db" stroke-width="2"/>
+<line x1="638.0" y1="274.0" x2="690.0" y2="216.0" stroke="#d1d5db" stroke-width="2"/>
+<line x1="690.0" y1="216.0" x2="742.0" y2="158.0" stroke="#d1d5db" stroke-width="2"/>
+<line x1="742.0" y1="158.0" x2="794.0" y2="100.0" stroke="#d1d5db" stroke-width="2"/>
+<line x1="794.0" y1="100.0" x2="846.0" y2="158.0" stroke="#d1d5db" stroke-width="2"/>
+<rect x="150" y="80" width="40" height="40" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="170.0" y="106.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">P</text>
+<text x="170.0" y="316" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#9ca3af" font-weight="normal">0</text>
+<rect x="202" y="138" width="40" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="222.0" y="164.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">A</text>
+<text x="222.0" y="316" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#9ca3af" font-weight="normal">1</text>
+<rect x="254" y="196" width="40" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="274.0" y="222.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">Y</text>
+<text x="274.0" y="316" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#9ca3af" font-weight="normal">2</text>
+<rect x="306" y="254" width="40" height="40" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="326.0" y="280.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">P</text>
+<text x="326.0" y="316" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#9ca3af" font-weight="normal">3</text>
+<rect x="358" y="196" width="40" height="40" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="378.0" y="222.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">A</text>
+<text x="378.0" y="316" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#9ca3af" font-weight="normal">4</text>
+<rect x="410" y="138" width="40" height="40" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="430.0" y="164.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">L</text>
+<text x="430.0" y="316" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#9ca3af" font-weight="normal">5</text>
+<rect x="462" y="80" width="40" height="40" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="482.0" y="106.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">I</text>
+<text x="482.0" y="316" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#9ca3af" font-weight="normal">6</text>
+<rect x="514" y="138" width="40" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="534.0" y="164.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">S</text>
+<text x="534.0" y="316" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#9ca3af" font-weight="normal">7</text>
+<rect x="566" y="196" width="40" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="586.0" y="222.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">H</text>
+<text x="586.0" y="316" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#9ca3af" font-weight="normal">8</text>
+<rect x="618" y="254" width="40" height="40" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="638.0" y="280.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">I</text>
+<text x="638.0" y="316" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#9ca3af" font-weight="normal">9</text>
+<rect x="670" y="196" width="40" height="40" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="690.0" y="222.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">R</text>
+<text x="690.0" y="316" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#9ca3af" font-weight="normal">10</text>
+<rect x="722" y="138" width="40" height="40" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="742.0" y="164.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">I</text>
+<text x="742.0" y="316" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#9ca3af" font-weight="normal">11</text>
+<rect x="774" y="80" width="40" height="40" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="794.0" y="106.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">N</text>
+<text x="794.0" y="316" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#9ca3af" font-weight="normal">12</text>
+<rect x="826" y="138" width="40" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="846.0" y="164.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">G</text>
+<text x="846.0" y="316" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#9ca3af" font-weight="normal">13</text>
+<text x="126" y="316" font-family="Noto Sans CJK TC" font-size="12" text-anchor="end" fill="#9ca3af" font-weight="normal">i</text>
+<text x="500.0" y="348" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#4b5563" font-weight="normal">週期 = 2 × (numRows − 1) = 6：0 1 2 3 2 1 | 0 1 2 3 2 1 | 0 1</text>
+<text x="126" y="376" font-family="Noto Sans CJK TC" font-size="14" text-anchor="end" fill="#6b7280" font-weight="normal">每列各自 +=</text>
+<text x="126" y="408" font-family="Noto Sans CJK TC" font-size="15" text-anchor="end" fill="#4b5563" font-weight="bold">rows[0]</text>
+<rect x="150" y="382" width="40" height="40" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="170.0" y="408.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">P</text>
+<rect x="196" y="382" width="40" height="40" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="216.0" y="408.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">I</text>
+<rect x="242" y="382" width="40" height="40" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="262.0" y="408.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">N</text>
+<text x="126" y="458" font-family="Noto Sans CJK TC" font-size="15" text-anchor="end" fill="#4b5563" font-weight="bold">rows[1]</text>
+<rect x="150" y="432" width="40" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="170.0" y="458.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">A</text>
+<rect x="196" y="432" width="40" height="40" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="216.0" y="458.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">L</text>
+<rect x="242" y="432" width="40" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="262.0" y="458.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">S</text>
+<rect x="288" y="432" width="40" height="40" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="308.0" y="458.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">I</text>
+<rect x="334" y="432" width="40" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="354.0" y="458.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">G</text>
+<text x="126" y="508" font-family="Noto Sans CJK TC" font-size="15" text-anchor="end" fill="#4b5563" font-weight="bold">rows[2]</text>
+<rect x="150" y="482" width="40" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="170.0" y="508.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">Y</text>
+<rect x="196" y="482" width="40" height="40" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="216.0" y="508.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">A</text>
+<rect x="242" y="482" width="40" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="262.0" y="508.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">H</text>
+<rect x="288" y="482" width="40" height="40" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="308.0" y="508.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">R</text>
+<text x="126" y="558" font-family="Noto Sans CJK TC" font-size="15" text-anchor="end" fill="#4b5563" font-weight="bold">rows[3]</text>
+<rect x="150" y="532" width="40" height="40" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="170.0" y="558.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">P</text>
+<rect x="196" y="532" width="40" height="40" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="216.0" y="558.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">I</text>
+<text x="410" y="478" font-family="Noto Sans CJK TC" font-size="17" text-anchor="start" fill="#111827" font-weight="bold">依序接起來 → "PINALSIGYAHRPI"</text>
+<text x="410" y="504" font-family="Noto Sans CJK TC" font-size="13" text-anchor="start" fill="#6b7280" font-weight="normal">橘：碰到邊界、下一步轉向　藍：往下　綠：往上</text>
+</svg>

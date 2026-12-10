@@ -1,0 +1,56 @@
+# prob6 驗證（g++ 12 -O2 -std=c++17, aarch64, 2026-12-10）
+== prob6.cpp main ==
+PAHNAPLSIIGYIR
+PINALSIGYAHRPI
+AB
+
+== 拿掉 numRows <= 1 特判後跑 main（-D_GLIBCXX_ASSERTIONS）==
+PAHNAPLSIIGYIR
+PINALSIGYAHRPI
+Assertion '__n < this->size()' failed.
+
+== 排列圖 ==
+PAYPALISHIRING, numRows=3
+  P A H N
+  APLSIIG
+  Y I R
+PAYPALISHIRING, numRows=4
+  P  I  N
+  A LS IG
+  YA HR
+  P  I
+
+== rowIndex 追蹤 PAYPALISHIRING, numRows=4 ==
+  01232101232101
+
+== numRows=1 不加特判時的 rowIndex（"AB"）==
+  i=0 寫入 rows[0]
+  i=1 寫入 rows[-1]   <-- 越界
+
+== 固定測資 ==
+"PAYPALISHIRING"   R=3     -> PAHNAPLSIIGYIR   OK
+"PAYPALISHIRING"   R=4     -> PINALSIGYAHRPI   OK
+"AB"               R=1     -> AB               OK
+"A"                R=1     -> A                OK
+"AB"               R=2     -> AB               OK
+"ABC"              R=2     -> ACB              OK
+"ABCD"             R=2     -> ACBD             OK
+"ABC"              R=3     -> ABC              OK
+"ABC"              R=5     -> ABC              OK
+"ABCDEFGHIJ"       R=1000  -> ABCDEFGHIJ       OK
+"A,b.C"            R=3     -> AC,.b            OK
+
+== 隨機 100000 組（長度 1..40，numRows 1..45，seed 12345），跟畫格子的參考解比較 ==
+prob6 失敗 0 組；週期公式解失敗 0 組
+
+== 耗時 ==
+n=1000（題目上限），numRows = 2、3、10、999 各跑一次：共 155 µs
+
+== 拿掉 numRows <= 1 特判，不開檢查（-O0）跑 main ==
+PAHNAPLSIIGYIR
+PINALSIGYAHRPI
+A
+exit=0
+
+== 只拿掉 numRows >= s.length() 特判，重跑同一組隨機 ==
+prob6 失敗 0 組；週期公式解失敗 0 組

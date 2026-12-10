@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/></marker><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#dc2626"/></marker></defs>
+<text x="450.0" y="34" font-family="Noto Sans CJK TC" font-size="21" text-anchor="middle" fill="#111827" font-weight="bold">numRows = 1 沒有特判時：同一步就同時撞到上下兩個邊界</text>
+<rect x="170" y="110" width="72" height="40" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="206.0" y="135.4" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#111827" font-weight="bold">rows[-1]</text>
+<rect x="250" y="110" width="72" height="40" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="286.0" y="135.4" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#111827" font-weight="bold">rows[0]</text>
+<text x="206" y="98" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#dc2626" font-weight="bold">陣列外</text>
+<text x="286" y="98" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#4b5563" font-weight="normal">唯一的一列</text>
+<text x="360" y="114" font-family="Noto Sans CJK TC" font-size="16" text-anchor="start" fill="#111827" font-weight="normal">i=0：寫 'A' 到 rows[0]</text>
+<text x="360" y="144" font-family="Noto Sans CJK TC" font-size="16" text-anchor="start" fill="#111827" font-weight="normal">0 + step(1) &gt;= 1 → 撞到下邊界，step 改成 −1</text>
+<text x="360" y="174" font-family="Noto Sans CJK TC" font-size="16" text-anchor="start" fill="#dc2626" font-weight="bold">rowIndex = 0 + (−1) = −1</text>
+<text x="360" y="204" font-family="Noto Sans CJK TC" font-size="16" text-anchor="start" fill="#dc2626" font-weight="bold">i=1：寫 'B' 到 rows[−1] → 越界（未定義行為）</text>
+<path d="M286,156 Q246,190 206,158" fill="none" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="450.0" y="262" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">反轉方向的前提是「另一邊還有空間」；只有一列時，往上往下都出界</text>
+<text x="450.0" y="292" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#4b5563" font-weight="normal">實測：開 _GLIBCXX_ASSERTIONS 直接 abort；不開時默默輸出 "A"，exit 0</text>
+</svg>

@@ -24,6 +24,7 @@
 | 12 | [整數轉羅馬數字](https://leetcode.com/problems/integer-to-roman/) | Medium | 逐位拼接法 | [prob12.cpp](prob12.cpp) | [prob12.md](prob12.md) |
 | 13 | [羅馬數字轉整數](https://leetcode.com/problems/roman-to-integer/) | Easy | 由右往左，比右邊鄰居小就減 | [prob13.cpp](prob13.cpp) | [prob13.md](prob13.md) |
 | 14 | [最長公共前綴](https://leetcode.com/problems/longest-common-prefix/) | Easy | 垂直掃描，先算最短長度 | [prob14.cpp](prob14.cpp) | [prob14.md](prob14.md) |
+| 15 | [三數之和](https://leetcode.com/problems/3sum/) | Medium | 排序＋雜湊表查第三個數，三個選擇點都去重 | [prob15.cpp](prob15.cpp) | [prob15.md](prob15.md) |
 
 ## 資料夾
 

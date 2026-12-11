@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<text x="450.0" y="34" font-family="Noto Sans CJK TC" font-size="20" text-anchor="middle" fill="#111827" font-weight="bold">排序後固定前兩個數，第三個數用雜湊表查：值存在，而且位置在 j 後面</text>
+<text x="200" y="120" font-family="Noto Sans CJK TC" font-size="15" text-anchor="end" fill="#4b5563" font-weight="bold">排序後</text>
+<rect x="220" y="90" width="46" height="46" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="243.0" y="119.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">-4</text>
+<text x="243.0" y="80" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">0</text>
+<rect x="274" y="90" width="46" height="46" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="297.0" y="119.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">-1</text>
+<text x="297.0" y="80" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">1</text>
+<rect x="328" y="90" width="46" height="46" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="351.0" y="119.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">-1</text>
+<text x="351.0" y="80" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">2</text>
+<rect x="382" y="90" width="46" height="46" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="405.0" y="119.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">0</text>
+<text x="405.0" y="80" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">3</text>
+<rect x="436" y="90" width="46" height="46" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="459.0" y="119.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">1</text>
+<text x="459.0" y="80" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">4</text>
+<rect x="490" y="90" width="46" height="46" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="513.0" y="119.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">2</text>
+<text x="513.0" y="80" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">5</text>
+<text x="297.0" y="158" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#2563eb" font-weight="bold">i</text>
+<text x="405.0" y="158" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#d97706" font-weight="bold">j</text>
+<text x="459.0" y="158" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#16a34a" font-weight="bold">第三個</text>
+<text x="200" y="238" font-family="Noto Sans CJK TC" font-size="15" text-anchor="end" fill="#4b5563" font-weight="bold">numberMap</text>
+<text x="200" y="258" font-family="Noto Sans CJK TC" font-size="12" text-anchor="end" fill="#6b7280" font-weight="normal">值 → 最後 index</text>
+<rect x="220" y="210" width="82" height="46" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="261.0" y="238.76" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">-4 → 0</text>
+<rect x="312" y="210" width="82" height="46" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="353.0" y="238.76" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">-1 → 2</text>
+<rect x="404" y="210" width="82" height="46" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="445.0" y="238.76" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">0 → 3</text>
+<rect x="496" y="210" width="82" height="46" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="537.0" y="238.76" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">1 → 4</text>
+<rect x="588" y="210" width="82" height="46" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="629.0" y="238.76" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">2 → 5</text>
+<text x="353" y="276" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#6b7280" font-weight="normal">兩個 -1 只留一筆（最後的 index 2）</text>
+<text x="450.0" y="310" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">i = 1（-1）、j = 3（0）→ complement = −(−1 + 0) = 1</text>
+<text x="450.0" y="340" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#16a34a" font-weight="bold">numberMap[1] = 4 &gt; j = 3 → 加入 [-1, 0, 1]</text>
+<text x="450.0" y="382" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#4b5563" font-weight="normal">「&gt; j」同時保證兩件事：第三個數不會重用 i、j 那一格；三個數依位置排好，值也是由小到大</text>
+<text x="450.0" y="410" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#4b5563" font-weight="normal">存「最後」的 index：同一個值有好幾個時，只要最後那個在 j 後面就能用</text>
+</svg>

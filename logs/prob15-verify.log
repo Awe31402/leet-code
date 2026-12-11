@@ -1,0 +1,48 @@
+# prob15 驗證（g++ 12 -O2 -std=c++17, aarch64, 2026-12-11）
+== prob15.cpp main（-Wall -Wextra -fsanitize=address,undefined）==
+prob15.cpp:22:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’
+prob15.cpp:33:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’
+prob15.cpp:38:35: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’
+[-1, -1, 2]
+[-1, 0, 1]
+
+[0, 0, 0]
+
+== 第一版的三個 bug ==
+1. [0,0,0,0]                     第一版：[0,0,0] [0,0,0]            應該：[0,0,0]
+2. [-2,0,1,1,2]                  第一版：[-2,0,2]                   應該：[-2,0,2] [-2,1,1]
+3. 同一物件先跑範例1，再跑 [1,2,-2,-1] 第一版：[-1,1,0]     應該：(空)
+
+== 修正版跑同樣三筆 ==
+1. [0,0,0] 
+2. [-2,0,2] [-2,1,1] 
+3. (空)
+
+== 第一版：bug 1 的 [0,0,0,0] 逐步 ==
+  numberMap = {0 -> 3}
+  i=0 j=1 complement=0 numberMap[0]=3 > j → 加入 [0,0,0]，break
+  i=1 j=2 complement=0 numberMap[0]=3 > j → 加入 [0,0,0]，break
+  i=2 j=3 complement=0 numberMap[0]=3 <= j → 沒有
+
+== 修正版：[-2,0,1,1,2] 逐步 ==
+  numberMap = {-2->0, 0->1, 1->3, 2->4}
+  i=0 j=1 (-2,0) complement=2 index 4 > j → 加入
+  i=0 j=2 (-2,1) complement=1 index 3 > j → 加入
+  i=0 j=3 值 1 跟上一個一樣 → 跳過
+  i=0 j=4 (-2,2) complement=0 index 1 <= j → 不行
+  i=1 j=2 (0,1) complement=-1 不在表裡
+  i=1 j=3 值 1 跟上一個一樣 → 跳過
+  i=1 j=4 (0,2) complement=-2 index 0 <= j → 不行
+  i=2 j=3 (1,1) complement=-2 index 0 <= j → 不行
+  i=2 j=4 (1,2) complement=-3 不在表裡
+  i=3 值 1 跟上一個一樣 → 跳過
+
+== 隨機對拍 50000 組（長度 0..12，值 -5..5，同一個物件連續呼叫，seed 12345），跟 O(n^3) 暴力比 ==
+第一版：答案不同 32816 組，其中含重複解 15486 組
+修正版：答案不同 0 組，含重複解 0 組
+雙指針參考解：答案不同 0 組
+
+== 耗時（n=3000，題目上限）==
+隨機 ±1e5：修正版 103.8 ms（16600 組解），其中泡沫排序 + 建表 9.7 ms
+          雙指針（std::sort）16.7 ms（16600 組解），其中 std::sort 0.14 ms
+全部是 0：修正版 4.1 ms（1 組解）

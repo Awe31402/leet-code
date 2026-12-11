@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<text x="480.0" y="34" font-family="Noto Sans CJK TC" font-size="21" text-anchor="middle" fill="#111827" font-weight="bold">重複解來自「相同的值在不同位置」：三個選擇點都要去重</text>
+<text x="60" y="110" font-family="Noto Sans CJK TC" font-size="16" text-anchor="start" fill="#dc2626" font-weight="bold">第一版 [0,0,0,0]</text>
+<rect x="250" y="80" width="46" height="46" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="273.0" y="109.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">0</text>
+<rect x="304" y="80" width="46" height="46" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="327.0" y="109.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">0</text>
+<rect x="358" y="80" width="46" height="46" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="381.0" y="109.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">0</text>
+<rect x="412" y="80" width="46" height="46" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="435.0" y="109.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">0</text>
+<text x="480" y="110" font-family="Noto Sans CJK TC" font-size="16" text-anchor="start" fill="#dc2626" font-weight="bold">i=0 j=1 → [0,0,0]</text>
+<rect x="250" y="140" width="46" height="46" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="273.0" y="169.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">0</text>
+<rect x="304" y="140" width="46" height="46" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="327.0" y="169.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">0</text>
+<rect x="358" y="140" width="46" height="46" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="381.0" y="169.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">0</text>
+<rect x="412" y="140" width="46" height="46" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="435.0" y="169.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">0</text>
+<text x="480" y="170" font-family="Noto Sans CJK TC" font-size="16" text-anchor="start" fill="#dc2626" font-weight="bold">i=1 j=2 → [0,0,0]</text>
+<text x="676" y="140" font-family="Noto Sans CJK TC" font-size="14" text-anchor="start" fill="#dc2626" font-weight="normal">i 換了位置，值還是 0</text>
+<text x="676" y="162" font-family="Noto Sans CJK TC" font-size="14" text-anchor="start" fill="#dc2626" font-weight="normal">→ 同一組又找一次</text>
+<text x="140" y="240" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#6b7280" font-weight="bold">選擇點</text>
+<text x="420" y="240" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#6b7280" font-weight="bold">第一版</text>
+<text x="720" y="240" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#6b7280" font-weight="bold">修正版</text>
+<text x="140" y="274" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#111827" font-weight="bold">第一個數 i</text>
+<text x="420" y="274" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#dc2626" font-weight="normal">沒有去重 → [0,0,0] 兩次</text>
+<text x="720" y="274" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#16a34a" font-weight="normal">nums[i] == nums[i-1] 就跳過</text>
+<text x="140" y="308" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#111827" font-weight="bold">第二個數 j</text>
+<text x="420" y="308" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#dc2626" font-weight="normal">用 break 擋，但漏解</text>
+<text x="720" y="308" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#16a34a" font-weight="normal">j &gt; i+1 且 nums[j] == nums[j-1] 就跳過</text>
+<text x="140" y="342" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#111827" font-weight="bold">第三個數</text>
+<text x="420" y="342" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#16a34a" font-weight="normal">numberMap 一個值一筆，天然去重</text>
+<text x="720" y="342" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#16a34a" font-weight="normal">同左</text>
+<text x="60" y="430" font-family="Noto Sans CJK TC" font-size="16" text-anchor="start" fill="#dc2626" font-weight="bold">第一版 [-2,0,1,1,2]</text>
+<rect x="250" y="400" width="46" height="46" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="273.0" y="429.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">-2</text>
+<rect x="304" y="400" width="46" height="46" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="327.0" y="429.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">0</text>
+<rect x="358" y="400" width="46" height="46" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="381.0" y="429.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">1</text>
+<rect x="412" y="400" width="46" height="46" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="435.0" y="429.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">1</text>
+<rect x="466" y="400" width="46" height="46" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="489.0" y="429.84" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">2</text>
+<text x="534" y="420" font-family="Noto Sans CJK TC" font-size="16" text-anchor="start" fill="#111827" font-weight="bold">i=0 j=1 → [-2,0,2]，break</text>
+<text x="534" y="444" font-family="Noto Sans CJK TC" font-size="16" text-anchor="start" fill="#dc2626" font-weight="bold">j=2 的 [-2,1,1] 根本沒試到</text>
+<text x="480.0" y="520" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#4b5563" font-weight="normal">break 是兩數之和「只有一組解」的習慣；這題要所有解，去重要靠跳過相同的值，不能靠提早離開</text>
+</svg>

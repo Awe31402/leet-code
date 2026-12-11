@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="34" font-family="Noto Sans CJK TC" font-size="20" text-anchor="middle" fill="#111827" font-weight="bold">第一版只有 left、right 兩個指針，第三個數寫死成 nums[left+1]</text>
+<rect x="170" y="90" width="48" height="48" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="194.0" y="121" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">-5</text>
+<text x="194.0" y="80" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#6b7280" font-weight="normal">0</text>
+<rect x="228" y="90" width="48" height="48" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="252.0" y="121" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">-5</text>
+<text x="252.0" y="80" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#6b7280" font-weight="normal">1</text>
+<rect x="286" y="90" width="48" height="48" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="310.0" y="121" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">-4</text>
+<text x="310.0" y="80" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#6b7280" font-weight="normal">2</text>
+<rect x="344" y="90" width="48" height="48" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="368.0" y="121" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">0</text>
+<text x="368.0" y="80" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#6b7280" font-weight="normal">3</text>
+<rect x="402" y="90" width="48" height="48" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="426.0" y="121" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">0</text>
+<text x="426.0" y="80" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#6b7280" font-weight="normal">4</text>
+<rect x="460" y="90" width="48" height="48" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="484.0" y="121" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">3</text>
+<text x="484.0" y="80" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#6b7280" font-weight="normal">5</text>
+<rect x="518" y="90" width="48" height="48" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="542.0" y="121" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">3</text>
+<text x="542.0" y="80" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#6b7280" font-weight="normal">6</text>
+<rect x="576" y="90" width="48" height="48" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="600.0" y="121" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">4</text>
+<text x="600.0" y="80" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#6b7280" font-weight="normal">7</text>
+<rect x="634" y="90" width="48" height="48" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="658.0" y="121" font-family="Noto Sans CJK TC" font-size="19" text-anchor="middle" fill="#111827" font-weight="bold">5</text>
+<text x="658.0" y="80" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#6b7280" font-weight="normal">8</text>
+<text x="194.0" y="160" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#d97706" font-weight="bold">left</text>
+<text x="658.0" y="160" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#d97706" font-weight="bold">right</text>
+<text x="252.0" y="160" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#dc2626" font-weight="bold">left+1</text>
+<text x="600.0" y="160" font-family="Noto Sans CJK TC" font-size="13" text-anchor="middle" fill="#dc2626" font-weight="bold">right−1</text>
+<text x="450.0" y="210" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">x = target − nums[left] − nums[right] = −2 − (−5) − 5 = -2</text>
+<text x="450.0" y="242" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="normal">left++ 要 x ≥ nums[right−1] = 4：不成立</text>
+<text x="450.0" y="268" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="normal">right-- 要 x ≤ nums[left+1] = -5：不成立</text>
+<text x="450.0" y="306" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#dc2626" font-weight="bold">兩個 if 都不成立 → left、right 都不動 → 下一輪一模一樣 → 無窮迴圈</text>
+<text x="450.0" y="342" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#4b5563" font-weight="normal">只要 x 落在 nums[left+1] 和 nums[right−1] 之間就會卡住；隨機測資 45% 卡死</text>
+<text x="450.0" y="368" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#4b5563" font-weight="normal">while 迴圈的每一輪都必須「保證」有東西在動，不能只是「通常」會動</text>
+</svg>

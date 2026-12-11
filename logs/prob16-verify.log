@@ -1,0 +1,47 @@
+# prob16 驗證（g++ 12 -O2 -std=c++17, aarch64, 2026-12-11）
+== prob16.cpp main（-Wall -Wextra -fsanitize=address,undefined）==
+prob16.cpp:14:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’
+prob16.cpp:15:35: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’
+prob16.cpp:16:39: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’
+prob16.cpp:31:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’
+2
+3
+-2
+
+== 第一版（只有兩個指針）跑三個範例 ==
+  target=1   第一版=2   正確=2 
+  target=3   第一版=3   正確=3 
+  target=-2  跑了 1 萬步還沒停（無窮迴圈）  正確=-2
+
+== 第一版卡住的那一步 ==
+  排序後：-5 -5 -4 0 0 3 3 4 5 
+  left=0 right=8 x=-2：x>=nums[right-1]=4? 否；x<=nums[left+1]=-5? 否   ← 兩個都不動
+  （之後每一輪都一樣，left、right 永遠不變）
+
+== 第一版隨機（長度 3..12，值 -10..10，target -20..20）==
+  100000 組：卡死 45392 組，有結束但答錯 11027 組
+
+== 現在版本：逐步追蹤 nums=[-1,2,1,-4] target=1 ==
+  排序後：-4 -1 1 2
+  i=0 l=1 r=3  sum=-4+-1+2=-3  |sum-target|=4（更新最佳）  → 太小，l++
+  i=0 l=2 r=3  sum=-4+1+2=-1  |sum-target|=2（更新最佳）  → 太小，l++
+  i=1 l=2 r=3  sum=-1+1+2=2   |sum-target|=1（更新最佳）  → 太大，r--
+  最佳 diff=1 → 回傳 2
+
+== 現在版本：固定測資 ==
+  [-1,2,1,-4]                target=1      -> 2      暴力=2      OK
+  [1,1,1,1]                  target=3      -> 3      暴力=3      OK
+  [4,0,5,-5,3,3,0,-4,-5]     target=-2     -> -2     暴力=-2     OK
+  [0,0,0]                    target=1      -> 0      暴力=0      OK
+  [1,2,3]                    target=100    -> 6      暴力=6      OK
+  [1,2,3]                    target=-100   -> 6      暴力=6      OK
+  [-1000,-1000,-1000]        target=10000  -> -3000  暴力=-3000  OK
+  [1000,1000,1000]           target=-10000 -> 3000   暴力=3000   OK
+  [-3,-2,-5,3,-4]            target=-1     -> -2     暴力=-2     OK
+
+== 隨機對拍 100000 組（長度 3..14，值 -20..20，target -60..60，seed 12345），跟暴力比「離 target 的距離」==
+距離不同 0 組；總和本身也相同 97696 組（其餘是距離相同的平手，題目保證不會出現）
+
+== 耗時（n=1000 題目上限，值 ±1000，target=10000 → 不會提早遇到相等）==
+暴力 O(n^3)：312.7 ms（答案 3000）
+固定 i＋雙指針 O(n^2)：1.07 ms（答案 3000）

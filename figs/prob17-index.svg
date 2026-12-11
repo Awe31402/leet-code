@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<rect width="100%" height="100%" fill="white"/>
+<text x="500.0" y="36" font-family="Noto Sans CJK TC" font-size="20" text-anchor="middle" fill="#111827" font-weight="bold">table 從 '1' 開始排，所以索引是 digits[i] − '1'</text>
+<text x="40.0" y="117" font-family="Noto Sans CJK TC" font-size="14" text-anchor="end" fill="#6b7280" font-weight="normal">字元</text>
+<text x="40.0" y="192" font-family="Noto Sans CJK TC" font-size="14" text-anchor="end" fill="#6b7280" font-weight="normal">−'1'</text>
+<text x="40.0" y="257" font-family="Noto Sans CJK TC" font-size="14" text-anchor="end" fill="#6b7280" font-weight="normal">table</text>
+<rect x="54.0" y="90" width="92" height="40" rx="5" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="100.0" y="117" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">'1'</text>
+<text x="100.0" y="148" font-family="Noto Sans CJK TC" font-size="11" text-anchor="middle" fill="#9ca3af" font-weight="normal">ASCII 49</text>
+<line x1="100.0" y1="154" x2="100.0" y2="163" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="80.0" y="165" width="40" height="40" rx="5" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="100.0" y="192" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">0</text>
+<line x1="100.0" y1="205" x2="100.0" y2="230" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="54.0" y="230" width="92" height="40" rx="5" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="100.0" y="257" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#6b7280" font-weight="bold">""</text>
+<rect x="154.0" y="90" width="92" height="40" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="200.0" y="117" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">'2'</text>
+<text x="200.0" y="148" font-family="Noto Sans CJK TC" font-size="11" text-anchor="middle" fill="#9ca3af" font-weight="normal">ASCII 50</text>
+<line x1="200.0" y1="154" x2="200.0" y2="163" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="180.0" y="165" width="40" height="40" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="200.0" y="192" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">1</text>
+<line x1="200.0" y1="205" x2="200.0" y2="230" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="154.0" y="230" width="92" height="40" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="200.0" y="257" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">"abc"</text>
+<rect x="254.0" y="90" width="92" height="40" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="300.0" y="117" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">'3'</text>
+<text x="300.0" y="148" font-family="Noto Sans CJK TC" font-size="11" text-anchor="middle" fill="#9ca3af" font-weight="normal">ASCII 51</text>
+<line x1="300.0" y1="154" x2="300.0" y2="163" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="280.0" y="165" width="40" height="40" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="300.0" y="192" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">2</text>
+<line x1="300.0" y1="205" x2="300.0" y2="230" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="254.0" y="230" width="92" height="40" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="300.0" y="257" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">"def"</text>
+<rect x="354.0" y="90" width="92" height="40" rx="5" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="400.0" y="117" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">'4'</text>
+<text x="400.0" y="148" font-family="Noto Sans CJK TC" font-size="11" text-anchor="middle" fill="#9ca3af" font-weight="normal">ASCII 52</text>
+<line x1="400.0" y1="154" x2="400.0" y2="163" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="380.0" y="165" width="40" height="40" rx="5" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="400.0" y="192" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">3</text>
+<line x1="400.0" y1="205" x2="400.0" y2="230" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="354.0" y="230" width="92" height="40" rx="5" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="400.0" y="257" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">"ghi"</text>
+<rect x="454.0" y="90" width="92" height="40" rx="5" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="500.0" y="117" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">'5'</text>
+<text x="500.0" y="148" font-family="Noto Sans CJK TC" font-size="11" text-anchor="middle" fill="#9ca3af" font-weight="normal">ASCII 53</text>
+<line x1="500.0" y1="154" x2="500.0" y2="163" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="480.0" y="165" width="40" height="40" rx="5" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="500.0" y="192" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">4</text>
+<line x1="500.0" y1="205" x2="500.0" y2="230" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="454.0" y="230" width="92" height="40" rx="5" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="500.0" y="257" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">"jkl"</text>
+<rect x="554.0" y="90" width="92" height="40" rx="5" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="600.0" y="117" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">'6'</text>
+<text x="600.0" y="148" font-family="Noto Sans CJK TC" font-size="11" text-anchor="middle" fill="#9ca3af" font-weight="normal">ASCII 54</text>
+<line x1="600.0" y1="154" x2="600.0" y2="163" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="580.0" y="165" width="40" height="40" rx="5" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="600.0" y="192" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">5</text>
+<line x1="600.0" y1="205" x2="600.0" y2="230" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="554.0" y="230" width="92" height="40" rx="5" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="600.0" y="257" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">"mno"</text>
+<rect x="654.0" y="90" width="92" height="40" rx="5" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="700.0" y="117" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">'7'</text>
+<text x="700.0" y="148" font-family="Noto Sans CJK TC" font-size="11" text-anchor="middle" fill="#9ca3af" font-weight="normal">ASCII 55</text>
+<line x1="700.0" y1="154" x2="700.0" y2="163" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="680.0" y="165" width="40" height="40" rx="5" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="700.0" y="192" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">6</text>
+<line x1="700.0" y1="205" x2="700.0" y2="230" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="654.0" y="230" width="92" height="40" rx="5" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="700.0" y="257" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">"pqrs"</text>
+<rect x="754.0" y="90" width="92" height="40" rx="5" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="800.0" y="117" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">'8'</text>
+<text x="800.0" y="148" font-family="Noto Sans CJK TC" font-size="11" text-anchor="middle" fill="#9ca3af" font-weight="normal">ASCII 56</text>
+<line x1="800.0" y1="154" x2="800.0" y2="163" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="780.0" y="165" width="40" height="40" rx="5" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="800.0" y="192" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">7</text>
+<line x1="800.0" y1="205" x2="800.0" y2="230" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="754.0" y="230" width="92" height="40" rx="5" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="800.0" y="257" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">"tuv"</text>
+<rect x="854.0" y="90" width="92" height="40" rx="5" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="900.0" y="117" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">'9'</text>
+<text x="900.0" y="148" font-family="Noto Sans CJK TC" font-size="11" text-anchor="middle" fill="#9ca3af" font-weight="normal">ASCII 57</text>
+<line x1="900.0" y1="154" x2="900.0" y2="163" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="880.0" y="165" width="40" height="40" rx="5" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="900.0" y="192" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#111827" font-weight="bold">8</text>
+<line x1="900.0" y1="205" x2="900.0" y2="230" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="854.0" y="230" width="92" height="40" rx="5" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="900.0" y="257" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">"wxyz"</text>
+<text x="100.0" y="294" font-family="Noto Sans CJK TC" font-size="12" text-anchor="middle" fill="#6b7280" font-weight="normal">'1' 沒字母</text>
+<text x="500.0" y="330" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#dc2626" font-weight="normal">'0' − '1' = −1 → table[−1] 越界（題目保證只有 2～9，所以不會發生）</text>
+<text x="500.0" y="360" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#374151" font-weight="normal">另一種常見寫法：table 前面放兩個空字串 {"", "", "abc", …}，用 digits[i] − '0' 查，數字＝索引，比較不會算錯</text>
+</svg>

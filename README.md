@@ -26,6 +26,7 @@
 | 14 | [最長公共前綴](https://leetcode.com/problems/longest-common-prefix/) | Easy | 2026-12-11 | 垂直掃描，先算最短長度 | [prob14.cpp](prob14.cpp) | [prob14.md](prob14.md) |
 | 15 | [三數之和](https://leetcode.com/problems/3sum/) | Medium | 2026-12-11 | 排序＋雜湊表查第三個數，三個選擇點都去重 | [prob15.cpp](prob15.cpp) | [prob15.md](prob15.md) |
 | 16 | [最接近的三數之和](https://leetcode.com/problems/3sum-closest/) | Medium | 2026-12-11 | 排序＋固定一個數＋雙指針 | [prob16.cpp](prob16.cpp) | [prob16.md](prob16.md) |
+| 17 | [電話號碼的字母組合](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | 2026-12-11 | 逐層展開，從 `{""}` 開始每層乘上新字母 | [prob17.cpp](prob17.cpp) | [prob17.md](prob17.md) |
 
 ## 資料夾
 

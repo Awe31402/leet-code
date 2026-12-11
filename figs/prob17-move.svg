@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640">
+<rect width="100%" height="100%" fill="white"/>
+<text x="500.0" y="36" font-family="Noto Sans CJK TC" font-size="20" text-anchor="middle" fill="#111827" font-weight="bold">兩種寫法差在哪：換層時「複製 vs 轉移」、長大時「一路搬家 vs 一次配好」</text>
+<defs><marker id="arr2563eb" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#2563eb"/></marker></defs>
+<defs><marker id="arr16a34a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#16a34a"/></marker></defs>
+<defs><marker id="arrdc2626" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#dc2626"/></marker></defs>
+<defs><marker id="arr9ca3af" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#9ca3af"/></marker></defs>
+<text x="40" y="80" font-family="Noto Sans CJK TC" font-size="17" text-anchor="start" fill="#111827" font-weight="bold">① 換層</text>
+<text x="40" y="108" font-family="Noto Sans CJK TC" font-size="15" text-anchor="start" fill="#dc2626" font-weight="bold">ret = tmp;（Origin：複製）</text>
+<rect x="40" y="125" width="70" height="34" rx="4" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="75" y="148" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#111827" font-weight="bold">tmp</text>
+<line x1="110" y1="142" x2="154" y2="142" stroke="#9ca3af" stroke-width="2" marker-end="url(#arr9ca3af)"/>
+<rect x="160" y="125" width="42" height="34" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="181.0" y="148" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#111827" font-weight="bold">ad</text>
+<rect x="206" y="125" width="42" height="34" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="227.0" y="148" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#111827" font-weight="bold">bd</text>
+<rect x="252" y="125" width="42" height="34" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="273.0" y="148" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#111827" font-weight="bold">cd</text>
+<rect x="298" y="125" width="42" height="34" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="319.0" y="148" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#111827" font-weight="bold">ae</text>
+<rect x="344" y="125" width="42" height="34" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="365.0" y="148" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#111827" font-weight="bold">…</text>
+<rect x="390" y="125" width="42" height="34" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="411.0" y="148" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#111827" font-weight="bold">cf</text>
+<rect x="40" y="175" width="70" height="34" rx="4" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="75" y="198" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#111827" font-weight="bold">ret</text>
+<line x1="110" y1="192" x2="154" y2="192" stroke="#dc2626" stroke-width="2" marker-end="url(#arrdc2626)"/>
+<rect x="160" y="175" width="42" height="34" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="181.0" y="198" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#111827" font-weight="bold">ad</text>
+<rect x="206" y="175" width="42" height="34" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="227.0" y="198" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#111827" font-weight="bold">bd</text>
+<rect x="252" y="175" width="42" height="34" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="273.0" y="198" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#111827" font-weight="bold">cd</text>
+<rect x="298" y="175" width="42" height="34" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="319.0" y="198" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#111827" font-weight="bold">ae</text>
+<rect x="344" y="175" width="42" height="34" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="365.0" y="198" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#111827" font-weight="bold">…</text>
+<rect x="390" y="175" width="42" height="34" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="411.0" y="198" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#111827" font-weight="bold">cf</text>
+<text x="40" y="235" font-family="Noto Sans CJK TC" font-size="13" text-anchor="start" fill="#4b5563" font-weight="normal">ret 另配一塊，n 個字串逐一複製；</text>
+<text x="40" y="255" font-family="Noto Sans CJK TC" font-size="13" text-anchor="start" fill="#4b5563" font-weight="normal">tmp 那塊下一輪迴圈就被釋放 → 白做一份</text>
+<text x="40" y="280" font-family="Noto Sans CJK TC" font-size="14" text-anchor="start" fill="#dc2626" font-weight="bold">O(n)，65536 個實測 1.46 ms</text>
+<text x="530" y="108" font-family="Noto Sans CJK TC" font-size="15" text-anchor="start" fill="#16a34a" font-weight="bold">ret = move(tmp);（新版：轉移）</text>
+<rect x="530" y="125" width="70" height="34" rx="4" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="565" y="148" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#111827" font-weight="bold">tmp</text>
+<line x1="600" y1="142" x2="644" y2="142" stroke="#9ca3af" stroke-width="2" marker-end="url(#arr9ca3af)"/>
+<text x="660" y="147" font-family="Noto Sans CJK TC" font-size="14" text-anchor="start" fill="#9ca3af" font-weight="normal">（空）</text>
+<rect x="530" y="175" width="70" height="34" rx="4" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="565" y="198" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#111827" font-weight="bold">ret</text>
+<line x1="600" y1="192" x2="644" y2="192" stroke="#16a34a" stroke-width="2" marker-end="url(#arr16a34a)"/>
+<rect x="650" y="175" width="42" height="34" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="671.0" y="198" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#111827" font-weight="bold">ad</text>
+<rect x="696" y="175" width="42" height="34" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="717.0" y="198" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#111827" font-weight="bold">bd</text>
+<rect x="742" y="175" width="42" height="34" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="763.0" y="198" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#111827" font-weight="bold">cd</text>
+<rect x="788" y="175" width="42" height="34" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="809.0" y="198" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#111827" font-weight="bold">ae</text>
+<rect x="834" y="175" width="42" height="34" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="855.0" y="198" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#111827" font-weight="bold">…</text>
+<rect x="880" y="175" width="42" height="34" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="901.0" y="198" font-family="Noto Sans CJK TC" font-size="14" text-anchor="middle" fill="#111827" font-weight="bold">cf</text>
+<text x="530" y="235" font-family="Noto Sans CJK TC" font-size="13" text-anchor="start" fill="#4b5563" font-weight="normal">vector 裡面只是指標＋大小＋容量，</text>
+<text x="530" y="255" font-family="Noto Sans CJK TC" font-size="13" text-anchor="start" fill="#4b5563" font-weight="normal">把指標交給 ret，tmp 清成空的</text>
+<text x="530" y="280" font-family="Noto Sans CJK TC" font-size="14" text-anchor="start" fill="#16a34a" font-weight="bold">O(1)，跟有幾個字串無關（0.00006 ms）</text>
+<line x1="40" y1="305" x2="960" y2="305" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="40" y="340" font-family="Noto Sans CJK TC" font-size="17" text-anchor="start" fill="#111827" font-weight="bold">② tmp 長大（以 9 個元素為例）</text>
+<text x="40" y="368" font-family="Noto Sans CJK TC" font-size="15" text-anchor="start" fill="#dc2626" font-weight="bold">不 reserve（Origin）：容量不夠就配 2 倍、全部搬過去</text>
+<rect x="150" y="385" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="140" y="400" font-family="Noto Sans CJK TC" font-size="12" text-anchor="end" fill="#6b7280" font-weight="normal">容量 1</text>
+<rect x="150" y="411" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="168" y="411" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="140" y="426" font-family="Noto Sans CJK TC" font-size="12" text-anchor="end" fill="#6b7280" font-weight="normal">容量 2</text>
+<text x="194" y="426" font-family="Noto Sans CJK TC" font-size="12" text-anchor="start" fill="#dc2626" font-weight="normal">搬 1 個</text>
+<rect x="150" y="437" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="168" y="437" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="186" y="437" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="204" y="437" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="140" y="452" font-family="Noto Sans CJK TC" font-size="12" text-anchor="end" fill="#6b7280" font-weight="normal">容量 4</text>
+<text x="230" y="452" font-family="Noto Sans CJK TC" font-size="12" text-anchor="start" fill="#dc2626" font-weight="normal">搬 2 個</text>
+<rect x="150" y="463" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="168" y="463" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="186" y="463" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="204" y="463" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="222" y="463" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="240" y="463" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="258" y="463" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="276" y="463" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="140" y="478" font-family="Noto Sans CJK TC" font-size="12" text-anchor="end" fill="#6b7280" font-weight="normal">容量 8</text>
+<text x="302" y="478" font-family="Noto Sans CJK TC" font-size="12" text-anchor="start" fill="#dc2626" font-weight="normal">搬 4 個</text>
+<rect x="150" y="489" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="168" y="489" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="186" y="489" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="204" y="489" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="222" y="489" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="240" y="489" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="258" y="489" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="276" y="489" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="294" y="489" width="15" height="20" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="312" y="489" width="15" height="20" rx="2" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<rect x="330" y="489" width="15" height="20" rx="2" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<rect x="348" y="489" width="15" height="20" rx="2" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<rect x="366" y="489" width="15" height="20" rx="2" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<rect x="384" y="489" width="15" height="20" rx="2" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<rect x="402" y="489" width="15" height="20" rx="2" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<rect x="420" y="489" width="15" height="20" rx="2" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+<text x="140" y="504" font-family="Noto Sans CJK TC" font-size="12" text-anchor="end" fill="#6b7280" font-weight="normal">容量 16</text>
+<text x="446" y="504" font-family="Noto Sans CJK TC" font-size="12" text-anchor="start" fill="#dc2626" font-weight="normal">搬 8 個</text>
+<text x="40" y="530" font-family="Noto Sans CJK TC" font-size="14" text-anchor="start" fill="#dc2626" font-weight="bold">配置 5 次、搬 1+2+4+8 = 15 個</text>
+<text x="530" y="368" font-family="Noto Sans CJK TC" font-size="15" text-anchor="start" fill="#16a34a" font-weight="bold">reserve(9)（新版）：一次配好，之後只往裡面放</text>
+<rect x="640" y="385" width="15" height="20" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<rect x="658" y="385" width="15" height="20" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<rect x="676" y="385" width="15" height="20" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<rect x="694" y="385" width="15" height="20" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<rect x="712" y="385" width="15" height="20" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<rect x="730" y="385" width="15" height="20" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<rect x="748" y="385" width="15" height="20" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<rect x="766" y="385" width="15" height="20" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<rect x="784" y="385" width="15" height="20" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="630" y="400" font-family="Noto Sans CJK TC" font-size="12" text-anchor="end" fill="#6b7280" font-weight="normal">容量 9</text>
+<text x="530" y="530" font-family="Noto Sans CJK TC" font-size="14" text-anchor="start" fill="#16a34a" font-weight="bold">配置 1 次、搬 0 個（個數 = ret.size() × 字母數，事先知道）</text>
+<text x="500.0" y="580" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#374151" font-weight="normal">"79797979"（65536 個）實測：Origin 8.39 ms → 只 reserve 6.89 → 只 move 6.08 → 兩個都用 2.39 ms</text>
+<text x="500.0" y="610" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#374151" font-weight="bold">輸出完全一樣（4680 組窮舉，連順序都相同），只差記憶體怎麼用</text>
+</svg>

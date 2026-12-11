@@ -1,0 +1,70 @@
+# prob17 驗證（g++ 12 -std=c++17, aarch64, 2026-12-11）
+== prob17.cpp main（-Wall -Wextra -fsanitize=address,undefined）==
+prob17.cpp:14:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::__cxx11::basic_string<char>::size_type’ 
+prob17.cpp:19:31: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::__cxx11::basic_string<char>::size_type’ 
+prob17.cpp:20:35: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ 
+prob17.cpp:32:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::__cxx11::basic_string<char>::size_type’ 
+prob17.cpp:38:31: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::__cxx11::basic_string<char>::size_type’ 
+prob17.cpp:39:35: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ 
+ad,bd,cd,ae,be,ce,af,bf,cf,
+
+== 對拍程式在 sanitizer 下跑一次：無錯誤 ==
+
+== 逐步追蹤 digits="23" ==
+  初始 ret=[""]（一個空字串，不是空陣列）
+  i=0 digit='2' table[1]="abc"  → ret(3)=[a,b,c]
+  i=1 digit='3' table[2]="def"  → ret(9)=[ad,bd,cd,ae,be,ce,af,bf,cf]
+
+== 固定測資（跟回溯解比：先排序再比集合）==
+  23         個數=9      回溯=9      重複=0  OK  前幾個=[ad,bd,cd,ae,be,ce,...]
+  2          個數=3      回溯=3      重複=0  OK  前幾個=[a,b,c]
+  7          個數=4      回溯=4      重複=0  OK  前幾個=[p,q,r,s]
+  9          個數=4      回溯=4      重複=0  OK  前幾個=[w,x,y,z]
+  79         個數=16     回溯=16     重複=0  OK  前幾個=[pw,qw,rw,sw,px,qx,...]
+  234        個數=27     回溯=27     重複=0  OK  前幾個=[adg,bdg,cdg,aeg,beg,ceg,...]
+  2222       個數=81     回溯=81     重複=0  OK  前幾個=[aaaa,baaa,caaa,abaa,bbaa,cbaa,...]
+  7979       個數=256    回溯=256    重複=0  OK  前幾個=[pwpw,qwpw,rwpw,swpw,pxpw,qxpw,...]
+  9999       個數=256    回溯=256    重複=0  OK  前幾個=[wwww,xwww,ywww,zwww,wxww,xxww,...]
+  23456789   個數=11664  回溯=11664  重複=0  OK  前幾個=[adgjmptw,bdgjmptw,cdgjmptw,aegjmptw,begjmptw,cegjmptw,...]
+
+== 空字串（新版題目 1<=len，舊版 0<=len 要回 []）==
+  letterCombinations("") = 1 個元素：[""]（舊版題目會判錯，期望 []）
+
+== 窮舉所有長度 1..4、數字 2..9 的輸入（8+64+512+4096 = 4680 組）==
+  4680 組，跟回溯不一致 0 組；Origin 和 move+reserve 輸出（含順序）不同 0 組
+
+== 順序：本解 vs 回溯（字典序）==
+  本解 "23"：[ad,bd,cd,ae,be,ce,af,bf,cf]
+  回溯 "23"：[ad,ae,af,bd,be,bf,cd,ce,cf]
+
+== 每層 tmp 的搬家次數（容量變了幾次）："79797979" ==
+  第 1 層：     4 個  不 reserve 配置  3 次（最後容量      4）  reserve 配置 1 次、之後 0 次
+  第 2 層：    16 個  不 reserve 配置  5 次（最後容量     16）  reserve 配置 1 次、之後 0 次
+  第 3 層：    64 個  不 reserve 配置  7 次（最後容量     64）  reserve 配置 1 次、之後 0 次
+  第 4 層：   256 個  不 reserve 配置  9 次（最後容量    256）  reserve 配置 1 次、之後 0 次
+  第 5 層：  1024 個  不 reserve 配置 11 次（最後容量   1024）  reserve 配置 1 次、之後 0 次
+  第 6 層：  4096 個  不 reserve 配置 13 次（最後容量   4096）  reserve 配置 1 次、之後 0 次
+  第 7 層： 16384 個  不 reserve 配置 15 次（最後容量  16384）  reserve 配置 1 次、之後 0 次
+  第 8 層： 65536 個  不 reserve 配置 17 次（最後容量  65536）  reserve 配置 1 次、之後 0 次
+  合計：不 reserve 80 次，reserve 8 次
+
+== ret = tmp（複製）vs ret = move(tmp)：換層那一行本身花多久（"79797979" 最後一層 65536 個）==
+  複製 1.463 ms；move 0.000055 ms（100 次平均）
+
+== 耗時（100 次平均）==
+  23             9 個：Origin   0.0011 ms   move+reserve   0.0004 ms   回溯   0.0006 ms   Origin/新版 = 2.55 倍
+  9999         256 個：Origin   0.0155 ms   move+reserve   0.0093 ms   回溯   0.0084 ms   Origin/新版 = 1.66 倍
+  797979      4096 個：Origin   0.2160 ms   move+reserve   0.1327 ms   回溯   0.1267 ms   Origin/新版 = 1.63 倍
+  79797979   65536 個：Origin   5.6898 ms   move+reserve   3.2273 ms   回溯   2.8095 ms   Origin/新版 = 1.76 倍
+
+== 拆開看：move 和 reserve 各自省多少（四種組合輪流跑）==
+  9999（2000 次平均，5 輪取中位數）
+    複製、不 reserve（Origin）   0.0155 ms  （Origin 的 100%）
+    複製＋reserve               0.0122 ms  （Origin 的 79%）
+    move、不 reserve             0.0120 ms  （Origin 的 77%）
+    move＋reserve（新版）     0.0089 ms  （Origin 的 57%）
+  79797979（50 次平均，5 輪取中位數）
+    複製、不 reserve（Origin）   8.3935 ms  （Origin 的 100%）
+    複製＋reserve               6.8871 ms  （Origin 的 82%）
+    move、不 reserve             6.0761 ms  （Origin 的 72%）
+    move＋reserve（新版）     2.3904 ms  （Origin 的 28%）

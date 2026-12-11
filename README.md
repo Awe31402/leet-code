@@ -23,6 +23,7 @@
 | 11 | [盛最多水的容器](https://leetcode.com/problems/container-with-most-water/) | Medium | 雙指針，每次移矮的那根 | [prob11.cpp](prob11.cpp) | [prob11.md](prob11.md) |
 | 12 | [整數轉羅馬數字](https://leetcode.com/problems/integer-to-roman/) | Medium | 逐位拼接法 | [prob12.cpp](prob12.cpp) | [prob12.md](prob12.md) |
 | 13 | [羅馬數字轉整數](https://leetcode.com/problems/roman-to-integer/) | Easy | 由右往左，比右邊鄰居小就減 | [prob13.cpp](prob13.cpp) | [prob13.md](prob13.md) |
+| 14 | [最長公共前綴](https://leetcode.com/problems/longest-common-prefix/) | Easy | 垂直掃描，先算最短長度 | [prob14.cpp](prob14.cpp) | [prob14.md](prob14.md) |
 
 ## 資料夾
 

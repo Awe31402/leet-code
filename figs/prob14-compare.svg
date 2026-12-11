@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">
+<rect width="100%" height="100%" fill="white"/>
+<text x="460.0" y="34" font-family="Noto Sans CJK TC" font-size="21" text-anchor="middle" fill="#111827" font-weight="bold">同一組輸入，兩種掃描順序做了多少次字元比較</text>
+<text x="216.0" y="70" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#4b5563" font-weight="bold">水平：前綴逐個字串縮短</text>
+<rect x="90" y="90" width="32" height="32" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="106" y="112" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">a</text>
+<rect x="126" y="90" width="32" height="32" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="142" y="112" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">b</text>
+<rect x="162" y="90" width="32" height="32" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="178" y="112" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">c</text>
+<rect x="198" y="90" width="32" height="32" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="214" y="112" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">d</text>
+<rect x="234" y="90" width="32" height="32" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="250" y="112" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">e</text>
+<rect x="270" y="90" width="32" height="32" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="286" y="112" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">f</text>
+<rect x="306" y="90" width="32" height="32" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="322" y="112" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">g</text>
+<rect x="90" y="140" width="32" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="106" y="162" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">a</text>
+<rect x="126" y="140" width="32" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="142" y="162" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">b</text>
+<rect x="162" y="140" width="32" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="178" y="162" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">c</text>
+<rect x="198" y="140" width="32" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="214" y="162" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">d</text>
+<rect x="234" y="140" width="32" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="250" y="162" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">e</text>
+<rect x="270" y="140" width="32" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="286" y="162" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">f</text>
+<rect x="306" y="140" width="32" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="322" y="162" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">g</text>
+<text x="356" y="162" font-family="Noto Sans CJK TC" font-size="14" text-anchor="start" fill="#4b5563" font-weight="normal">比 7 次</text>
+<rect x="90" y="190" width="32" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="106" y="212" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">a</text>
+<rect x="126" y="190" width="32" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="142" y="212" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">b</text>
+<rect x="162" y="190" width="32" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="178" y="212" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">c</text>
+<rect x="198" y="190" width="32" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="214" y="212" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">d</text>
+<rect x="234" y="190" width="32" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="250" y="212" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">e</text>
+<rect x="270" y="190" width="32" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="286" y="212" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">f</text>
+<rect x="306" y="190" width="32" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="322" y="212" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">g</text>
+<text x="356" y="212" font-family="Noto Sans CJK TC" font-size="14" text-anchor="start" fill="#4b5563" font-weight="normal">比 7 次</text>
+<rect x="90" y="240" width="32" height="32" rx="5" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="106" y="262" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">x</text>
+<text x="356" y="262" font-family="Noto Sans CJK TC" font-size="14" text-anchor="start" fill="#4b5563" font-weight="normal">比 1 次</text>
+<text x="216.0" y="320" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#dc2626" font-weight="bold">共 15 次</text>
+<text x="646.0" y="70" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#2563eb" font-weight="bold">垂直（本解）：先算 minLength = 1</text>
+<rect x="520" y="90" width="32" height="32" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="536" y="112" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">a</text>
+<rect x="556" y="90" width="32" height="32" rx="5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+<text x="572" y="112" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">b</text>
+<rect x="592" y="90" width="32" height="32" rx="5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+<text x="608" y="112" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">c</text>
+<rect x="628" y="90" width="32" height="32" rx="5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+<text x="644" y="112" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">d</text>
+<rect x="664" y="90" width="32" height="32" rx="5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+<text x="680" y="112" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">e</text>
+<rect x="700" y="90" width="32" height="32" rx="5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+<text x="716" y="112" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">f</text>
+<rect x="736" y="90" width="32" height="32" rx="5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+<text x="752" y="112" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">g</text>
+<rect x="520" y="140" width="32" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="536" y="162" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">a</text>
+<rect x="556" y="140" width="32" height="32" rx="5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+<text x="572" y="162" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">b</text>
+<rect x="592" y="140" width="32" height="32" rx="5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+<text x="608" y="162" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">c</text>
+<rect x="628" y="140" width="32" height="32" rx="5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+<text x="644" y="162" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">d</text>
+<rect x="664" y="140" width="32" height="32" rx="5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+<text x="680" y="162" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">e</text>
+<rect x="700" y="140" width="32" height="32" rx="5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+<text x="716" y="162" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">f</text>
+<rect x="736" y="140" width="32" height="32" rx="5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+<text x="752" y="162" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">g</text>
+<rect x="520" y="190" width="32" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="536" y="212" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">a</text>
+<rect x="556" y="190" width="32" height="32" rx="5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+<text x="572" y="212" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">b</text>
+<rect x="592" y="190" width="32" height="32" rx="5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+<text x="608" y="212" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">c</text>
+<rect x="628" y="190" width="32" height="32" rx="5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+<text x="644" y="212" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">d</text>
+<rect x="664" y="190" width="32" height="32" rx="5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+<text x="680" y="212" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">e</text>
+<rect x="700" y="190" width="32" height="32" rx="5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+<text x="716" y="212" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">f</text>
+<rect x="736" y="190" width="32" height="32" rx="5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+<text x="752" y="212" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">g</text>
+<rect x="520" y="240" width="32" height="32" rx="5" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="536" y="262" font-family="Noto Sans CJK TC" font-size="16" text-anchor="middle" fill="#111827" font-weight="bold">x</text>
+<text x="646.0" y="320" font-family="Noto Sans CJK TC" font-size="17" text-anchor="middle" fill="#16a34a" font-weight="bold">共 3 次（只比第 0 欄）</text>
+<text x="460.0" y="380" font-family="Noto Sans CJK TC" font-size="15" text-anchor="middle" fill="#4b5563" font-weight="normal">水平掃描先把長前綴比完，才被最後一個短字串砍掉；垂直掃描一欄一欄走，第一個不同就停</text>
+</svg>

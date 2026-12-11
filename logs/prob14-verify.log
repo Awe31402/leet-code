@@ -1,0 +1,37 @@
+# prob14 驗證（g++ 12 -O2 -std=c++17, aarch64, 2026-12-11）
+== prob14.cpp main（-Wall -Wextra -fsanitize=address,undefined）==
+prob14.cpp:19:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘size_t’
+"fl"
+""
+"inters"
+""
+"throne"
+
+== 逐欄追蹤 ["flower","flow","flight"] ==
+  minLength = 4
+  i=0 基準 'f'：strs[1][0]='f'= strs[2][0]='f'= -> 全部相同
+  i=1 基準 'l'：strs[1][1]='l'= strs[2][1]='l'= -> 全部相同
+  i=2 基準 'o'：strs[1][2]='o'= strs[2][2]='i'≠ -> 回傳 "fl"
+
+== 固定測資 ==
+["flower","flow","flight"]                     -> "fl"       OK
+["dog","racecar","car"]                        -> ""         OK
+["interspecies","interstellar","interstate"]   -> "inters"   OK
+["throne","dungeon"]                           -> ""         OK
+["throne","throne"]                            -> "throne"   OK
+["a"]                                          -> "a"        OK
+[""]                                           -> ""         OK
+["","b"]                                       -> ""         OK
+["ab",""]                                      -> ""         OK
+["abc","abcd","ab"]                            -> "ab"       OK
+["aaa","aa","a"]                               -> "a"        OK
+["c","acc","ccc"]                              -> ""         OK
+
+== 隨機 100000 組（1..8 個字串、共用前綴 0..5 再接 0..3 個隨機字元，字母 {a,b}，含空字串，seed 12345）==
+跟水平掃描比較：prob14 失敗 0；不算 minLength 的變體失敗 0；排序比頭尾失敗 0
+
+== 耗時 ==
+最壞情況：200 個字串 × 200 字元（題目上限），全部相同 / 只有最後一格不同，各跑 1000 次：平均 36.7 µs／次（c=399000）
+
+== 同一支驗證程式開 -fsanitize=address,undefined -D_GLIBCXX_ASSERTIONS 再跑一次（含不算 minLength 的變體）==
+跟水平掃描比較：prob14 失敗 0；不算 minLength 的變體失敗 0；排序比頭尾失敗 0

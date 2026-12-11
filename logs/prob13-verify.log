@@ -1,0 +1,44 @@
+# prob13 驗證（g++ 12 -O2 -std=c++17, aarch64, 2026-12-11）
+== prob13.cpp main（-Wall -Wextra -fsanitize=address,undefined）==
+（沒有警告）
+1994
+58
+3
+
+== 追蹤 MCMXCIV（由右往左）==
+  i=6 'V' cur=5    prev=0    +5    result=5
+  i=5 'I' cur=1    prev=5    -1    result=4
+  i=4 'C' cur=100  prev=1    +100  result=104
+  i=3 'X' cur=10   prev=100  -10   result=94
+  i=2 'M' cur=1000 prev=10   +1000 result=1094
+  i=1 'C' cur=100  prev=1000 -100  result=994
+  i=0 'M' cur=1000 prev=100  +1000 result=1994
+
+== 固定測資 ==
+III        -> 3     OK
+LVIII      -> 58    OK
+MCMXCIV    -> 1994  OK
+IV         -> 4     OK
+IX         -> 9     OK
+XL         -> 40    OK
+XC         -> 90    OK
+CD         -> 400   OK
+CM         -> 900   OK
+MMMCMXCIX  -> 3999  OK
+I          -> 1     OK
+MDCLXVI    -> 1666  OK
+CDXLIV     -> 444   OK
+
+== 窮舉 1..3999：prob12 intToRoman 轉成羅馬數字，再用 prob13 轉回來 ==
+prob13 失敗 0 個；由左往右寫法失敗 0 個
+
+== 題目範圍外的輸入（只是觀察，題目保證輸入合法）==
+IIII   -> 4
+IC     -> 99
+VX     -> 5
+MMMM   -> 4000
+ABC    -> 100
+
+== 耗時（1..3999 全部轉一次，重複 200 輪，平均每個字串）==
+unordered_map 版（prob13）：91.6 ns
+int[128] 陣列版：9.3 ns
